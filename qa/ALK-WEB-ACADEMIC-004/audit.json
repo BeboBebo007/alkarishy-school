@@ -1,0 +1,1655 @@
+{
+  "task": "ALK–WEB–ACADEMIC–004 FINAL QA",
+  "branch": "development/alk-web-academic-001",
+  "base_commit": "68eb3f776336829f944aa4d8f96bedc8a3fc44a4",
+  "pages": 19,
+  "languages": [
+    "ar",
+    "en",
+    "de"
+  ],
+  "counts": {
+    "PASS": 271,
+    "FAIL": 0
+  },
+  "checks": [
+    {
+      "area": "inventory",
+      "item": "19-page sitemap matches HTML files",
+      "status": "PASS",
+      "detail": "19 sitemap routes vs 19 HTML files"
+    },
+    {
+      "area": "inventory",
+      "item": "requested page count",
+      "status": "PASS",
+      "detail": "19 HTML pages"
+    },
+    {
+      "area": "seo",
+      "item": "Podcast.html title",
+      "status": "PASS",
+      "detail": "مدرسة الوعي المتكامل – السلسلة التحليلية الصوتية"
+    },
+    {
+      "area": "seo",
+      "item": "Podcast.html description source",
+      "status": "PASS",
+      "detail": "present"
+    },
+    {
+      "area": "languages",
+      "item": "Podcast.html",
+      "status": "PASS",
+      "detail": "localized blocks: ['ar', 'de', 'en']"
+    },
+    {
+      "area": "links",
+      "item": "Podcast.html href=style.css",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "Podcast.html href=alk-academic.css",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "Podcast.html href=index.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "Podcast.html href=school.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "Podcast.html href=analysis.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "Podcast.html href=ai.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "Podcast.html href=Quantum.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "Podcast.html href=Projects.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "Podcast.html href=research.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "Podcast.html href=papers.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "Podcast.html href=Podcast.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "Podcast.html href=contact.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "Podcast.html src=alk-academic.js",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "Podcast.html src=Javascript.js",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "seo",
+      "item": "Projects.html title",
+      "status": "PASS",
+      "detail": "ÙØ¯Ø±Ø³Ø© Ø§ÙÙØ¹Ù Ø§ÙÙØªÙØ§ÙÙ â Ø§ÙÙØ´Ø§Ø±ÙØ¹ Ø§ÙØ¨Ø­Ø«ÙØ©"
+    },
+    {
+      "area": "seo",
+      "item": "Projects.html description source",
+      "status": "PASS",
+      "detail": "present"
+    },
+    {
+      "area": "languages",
+      "item": "Projects.html",
+      "status": "PASS",
+      "detail": "localized blocks: ['ar', 'de', 'en']"
+    },
+    {
+      "area": "links",
+      "item": "Projects.html href=style.css",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "Projects.html href=alk-academic.css",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "Projects.html href=index.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "Projects.html href=school.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "Projects.html href=analysis.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "Projects.html href=ai.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "Projects.html href=Quantum.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "Projects.html href=Projects.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "Projects.html href=research.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "Projects.html href=papers.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "Projects.html href=Podcast.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "Projects.html href=contact.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "Projects.html src=alk-academic.js",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "Projects.html src=Javascript.js",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "seo",
+      "item": "Quantum.html title",
+      "status": "PASS",
+      "detail": "ÙØ¯Ø±Ø³Ø© Ø§ÙÙØ¹Ù Ø§ÙÙØªÙØ§ÙÙ â Ø§ÙØ£Ø¨Ø­Ø§Ø« Ø§ÙÙÙÙÙÙØ©"
+    },
+    {
+      "area": "seo",
+      "item": "Quantum.html description source",
+      "status": "PASS",
+      "detail": "present"
+    },
+    {
+      "area": "languages",
+      "item": "Quantum.html",
+      "status": "PASS",
+      "detail": "localized blocks: ['ar', 'de', 'en']"
+    },
+    {
+      "area": "links",
+      "item": "Quantum.html href=style.css",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "Quantum.html href=alk-academic.css",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "Quantum.html href=index.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "Quantum.html href=school.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "Quantum.html href=analysis.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "Quantum.html href=ai.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "Quantum.html href=Quantum.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "Quantum.html href=Projects.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "Quantum.html href=research.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "Quantum.html href=papers.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "Quantum.html href=Podcast.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "Quantum.html href=contact.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "Quantum.html src=alk-academic.js",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "Quantum.html src=Javascript.js",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "seo",
+      "item": "about.html title",
+      "status": "PASS",
+      "detail": "Ø¹Ù ÙØ¯Ø±Ø³Ø© Ø§ÙÙØ¹Ù Ø§ÙÙØªÙØ§ÙÙ â ALK-ð-2025"
+    },
+    {
+      "area": "seo",
+      "item": "about.html description source",
+      "status": "PASS",
+      "detail": "present"
+    },
+    {
+      "area": "languages",
+      "item": "about.html",
+      "status": "PASS",
+      "detail": "localized blocks: ['ar', 'de', 'en']"
+    },
+    {
+      "area": "links",
+      "item": "about.html href=alk-academic.css",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "about.html href=index.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "about.html href=about.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "about.html href=books.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "about.html href=scrolls.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "about.html href=contact.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "about.html src=alk-academic.js",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "seo",
+      "item": "ai.html title",
+      "status": "PASS",
+      "detail": "ÙØ¯Ø±Ø³Ø© Ø§ÙÙØ¹Ù Ø§ÙÙØªÙØ§ÙÙ â Ø§ÙØ°ÙØ§Ø¡ Ø§ÙØ§ØµØ·ÙØ§Ø¹Ù"
+    },
+    {
+      "area": "seo",
+      "item": "ai.html description source",
+      "status": "PASS",
+      "detail": "present"
+    },
+    {
+      "area": "languages",
+      "item": "ai.html",
+      "status": "PASS",
+      "detail": "localized blocks: ['ar', 'de', 'en']"
+    },
+    {
+      "area": "links",
+      "item": "ai.html href=style.css",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "ai.html href=alk-academic.css",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "ai.html href=index.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "ai.html href=school.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "ai.html href=analysis.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "ai.html href=ai.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "ai.html href=Quantum.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "ai.html href=Projects.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "ai.html href=research.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "ai.html href=papers.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "ai.html href=Podcast.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "ai.html href=contact.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "ai.html src=alk-academic.js",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "ai.html src=Javascript.js",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "seo",
+      "item": "analysis.html title",
+      "status": "PASS",
+      "detail": "ÙØ¯Ø±Ø³Ø© Ø§ÙÙØ¹Ù Ø§ÙÙØªÙØ§ÙÙ â ØªØ­ÙÙÙ Ø§ÙØ£ÙØ¸ÙØ©"
+    },
+    {
+      "area": "seo",
+      "item": "analysis.html description source",
+      "status": "PASS",
+      "detail": "present"
+    },
+    {
+      "area": "languages",
+      "item": "analysis.html",
+      "status": "PASS",
+      "detail": "localized blocks: ['ar', 'de', 'en']"
+    },
+    {
+      "area": "links",
+      "item": "analysis.html href=style.css",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "analysis.html href=alk-academic.css",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "analysis.html href=index.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "analysis.html href=school.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "analysis.html href=analysis.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "analysis.html href=ai.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "analysis.html href=Quantum.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "analysis.html href=Projects.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "analysis.html href=research.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "analysis.html href=papers.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "analysis.html href=Podcast.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "analysis.html href=contact.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "analysis.html src=alk-academic.js",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "analysis.html src=Javascript.js",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "seo",
+      "item": "bashan.html title",
+      "status": "PASS",
+      "detail": "باشان – البصمة الزمنية للحقيقة الرقمية | ALK"
+    },
+    {
+      "area": "seo",
+      "item": "bashan.html description source",
+      "status": "PASS",
+      "detail": "present"
+    },
+    {
+      "area": "languages",
+      "item": "bashan.html",
+      "status": "PASS",
+      "detail": "localized blocks: ['ar', 'de', 'en']"
+    },
+    {
+      "area": "links",
+      "item": "bashan.html href=style.css",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "bashan.html href=alk-academic.css",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "bashan.html href=index.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "bashan.html src=alk-academic.js",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "seo",
+      "item": "books.html title",
+      "status": "PASS",
+      "detail": "ÙØªØ¨ ÙØ¯Ø±Ø³Ø© Ø§ÙÙØ¹Ù Ø§ÙÙØªÙØ§ÙÙ â ALK-ð-2025"
+    },
+    {
+      "area": "seo",
+      "item": "books.html description source",
+      "status": "PASS",
+      "detail": "present"
+    },
+    {
+      "area": "languages",
+      "item": "books.html",
+      "status": "PASS",
+      "detail": "localized blocks: ['ar', 'de', 'en']"
+    },
+    {
+      "area": "links",
+      "item": "books.html href=alk-academic.css",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "books.html href=index.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "books.html href=about.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "books.html href=books.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "books.html href=scrolls.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "books.html href=contact.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "books.html src=alk-academic.js",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "seo",
+      "item": "contact.html title",
+      "status": "PASS",
+      "detail": "ÙØ¯Ø±Ø³Ø© Ø§ÙÙØ¹Ù Ø§ÙÙØªÙØ§ÙÙ â Ø§ÙØªÙØ§ØµÙ"
+    },
+    {
+      "area": "seo",
+      "item": "contact.html description source",
+      "status": "PASS",
+      "detail": "present"
+    },
+    {
+      "area": "languages",
+      "item": "contact.html",
+      "status": "PASS",
+      "detail": "localized blocks: ['ar', 'de', 'en']"
+    },
+    {
+      "area": "links",
+      "item": "contact.html href=style.css",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "contact.html href=alk-academic.css",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "contact.html href=index.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "contact.html href=school.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "contact.html href=analysis.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "contact.html href=Projects.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "contact.html href=research.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "contact.html href=papers.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "contact.html href=Quantum.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "contact.html href=contact.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "contact.html src=alk-academic.js",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "contact.html src=Javascript.js",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "seo",
+      "item": "framework.html title",
+      "status": "PASS",
+      "detail": "ALK â Unified Control Architecture"
+    },
+    {
+      "area": "seo",
+      "item": "framework.html description source",
+      "status": "PASS",
+      "detail": "present"
+    },
+    {
+      "area": "languages",
+      "item": "framework.html",
+      "status": "PASS",
+      "detail": "localized blocks: ['ar', 'de', 'en']"
+    },
+    {
+      "area": "links",
+      "item": "framework.html href=style.css",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "framework.html href=alk-academic.css",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "framework.html href=index.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "framework.html href=analysis.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "framework.html href=analysis.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "framework.html href=Quantum.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "framework.html href=ai.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "framework.html href=research.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "framework.html href=contact.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "framework.html src=alk-academic.js",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "framework.html src=Javascript.js",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "seo",
+      "item": "gase.html title",
+      "status": "PASS",
+      "detail": "GASE Gateway | ALK"
+    },
+    {
+      "area": "seo",
+      "item": "gase.html description source",
+      "status": "PASS",
+      "detail": "present"
+    },
+    {
+      "area": "languages",
+      "item": "gase.html",
+      "status": "PASS",
+      "detail": "localized blocks: ['ar', 'de', 'en']"
+    },
+    {
+      "area": "links",
+      "item": "gase.html href=alk-academic.css",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "gase.html src=alk-academic.js",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "seo",
+      "item": "index.html title",
+      "status": "PASS",
+      "detail": "School of Integrated Consciousness | Bassam Alkarishy"
+    },
+    {
+      "area": "seo",
+      "item": "index.html description source",
+      "status": "PASS",
+      "detail": "present"
+    },
+    {
+      "area": "languages",
+      "item": "index.html",
+      "status": "PASS",
+      "detail": "localized blocks: ['ar', 'de', 'en']"
+    },
+    {
+      "area": "links",
+      "item": "index.html href=alk-academic.css",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "index.html href=./analysis.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "index.html href=./ai.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "index.html href=./Quantum.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "index.html href=./school.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "index.html href=./papers.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "index.html href=./Projects.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "index.html href=./research.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "index.html href=./Podcast.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "index.html href=./contact.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "index.html src=alk-academic.js",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "index.html src=./img/bassam-founder.jpg",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "seo",
+      "item": "license.html title",
+      "status": "PASS",
+      "detail": "Ø§ÙØªØ±Ø§Ø®ÙØµ â ALK ð"
+    },
+    {
+      "area": "seo",
+      "item": "license.html description source",
+      "status": "PASS",
+      "detail": "present"
+    },
+    {
+      "area": "languages",
+      "item": "license.html",
+      "status": "PASS",
+      "detail": "localized blocks: ['ar', 'de', 'en']"
+    },
+    {
+      "area": "links",
+      "item": "license.html href=alk-academic.css",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "license.html src=alk-academic.js",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "seo",
+      "item": "papers.html title",
+      "status": "PASS",
+      "detail": "ÙØ¯Ø±Ø³Ø© Ø§ÙÙØ¹Ù Ø§ÙÙØªÙØ§ÙÙ â Ø§ÙØ£ÙØ±Ø§Ù Ø§ÙØ¨Ø­Ø«ÙØ©"
+    },
+    {
+      "area": "seo",
+      "item": "papers.html description source",
+      "status": "PASS",
+      "detail": "present"
+    },
+    {
+      "area": "languages",
+      "item": "papers.html",
+      "status": "PASS",
+      "detail": "localized blocks: ['ar', 'de', 'en']"
+    },
+    {
+      "area": "links",
+      "item": "papers.html href=style.css",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "papers.html href=alk-academic.css",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "papers.html href=index.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "papers.html href=school.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "papers.html href=analysis.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "papers.html href=Projects.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "papers.html href=research.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "papers.html href=papers.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "papers.html href=Quantum.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "papers.html href=contact.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "papers.html src=alk-academic.js",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "papers.html src=zenodo-library.js",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "papers.html src=Javascript.js",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "seo",
+      "item": "research.html title",
+      "status": "PASS",
+      "detail": "Ø§ÙØ§ØªØ¬Ø§ÙØ§Øª Ø§ÙØ¨Ø­Ø«ÙØ© | ALK"
+    },
+    {
+      "area": "seo",
+      "item": "research.html description source",
+      "status": "PASS",
+      "detail": "present"
+    },
+    {
+      "area": "languages",
+      "item": "research.html",
+      "status": "PASS",
+      "detail": "localized blocks: ['ar', 'de', 'en']"
+    },
+    {
+      "area": "links",
+      "item": "research.html href=style.css",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "research.html href=alk-academic.css",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "research.html src=alk-academic.js",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "seo",
+      "item": "school.html title",
+      "status": "PASS",
+      "detail": "ÙØ¯Ø±Ø³Ø© Ø§ÙÙØ¹Ù Ø§ÙÙØªÙØ§ÙÙ â Ø­ÙÙ Ø§ÙÙØ¯Ø±Ø³Ø©"
+    },
+    {
+      "area": "seo",
+      "item": "school.html description source",
+      "status": "PASS",
+      "detail": "present"
+    },
+    {
+      "area": "languages",
+      "item": "school.html",
+      "status": "PASS",
+      "detail": "localized blocks: ['ar', 'de', 'en']"
+    },
+    {
+      "area": "links",
+      "item": "school.html href=style.css",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "school.html href=alk-academic.css",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "school.html href=index.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "school.html href=school.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "school.html href=analysis.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "school.html href=ai.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "school.html href=Quantum.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "school.html href=Projects.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "school.html href=research.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "school.html href=papers.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "school.html href=Podcast.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "school.html href=contact.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "school.html src=alk-academic.js",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "school.html src=Javascript.js",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "seo",
+      "item": "scrolls.html title",
+      "status": "PASS",
+      "detail": "Ø£Ø³ÙØ§Ø± ÙØ¯Ø±Ø³Ø© Ø§ÙÙØ¹Ù Ø§ÙÙØªÙØ§ÙÙ â ALK-ð-2025"
+    },
+    {
+      "area": "seo",
+      "item": "scrolls.html description source",
+      "status": "PASS",
+      "detail": "present"
+    },
+    {
+      "area": "languages",
+      "item": "scrolls.html",
+      "status": "PASS",
+      "detail": "localized blocks: ['ar', 'de', 'en']"
+    },
+    {
+      "area": "links",
+      "item": "scrolls.html href=alk-academic.css",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "scrolls.html href=index.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "scrolls.html href=about.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "scrolls.html href=books.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "scrolls.html href=scrolls.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "scrolls.html href=contact.html",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "scrolls.html src=alk-academic.js",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "seo",
+      "item": "stateguard.html title",
+      "status": "PASS",
+      "detail": "StateGuard | ALK"
+    },
+    {
+      "area": "seo",
+      "item": "stateguard.html description source",
+      "status": "PASS",
+      "detail": "present"
+    },
+    {
+      "area": "languages",
+      "item": "stateguard.html",
+      "status": "PASS",
+      "detail": "localized blocks: ['ar', 'de', 'en']"
+    },
+    {
+      "area": "links",
+      "item": "stateguard.html href=alk-academic.css",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "stateguard.html src=alk-academic.js",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "seo",
+      "item": "technologies.html title",
+      "status": "PASS",
+      "detail": "ALK Technologies | ALK"
+    },
+    {
+      "area": "seo",
+      "item": "technologies.html description source",
+      "status": "PASS",
+      "detail": "present"
+    },
+    {
+      "area": "languages",
+      "item": "technologies.html",
+      "status": "PASS",
+      "detail": "localized blocks: ['ar', 'de', 'en']"
+    },
+    {
+      "area": "links",
+      "item": "technologies.html href=alk-academic.css",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "technologies.html href=gase.html?lang=en",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "technologies.html href=stateguard.html?lang=en",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "technologies.html href=gase.html?lang=ar",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "technologies.html href=stateguard.html?lang=ar",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "technologies.html href=gase.html?lang=de",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "technologies.html href=stateguard.html?lang=de",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "links",
+      "item": "technologies.html src=alk-academic.js",
+      "status": "PASS",
+      "detail": "local target exists"
+    },
+    {
+      "area": "http",
+      "item": "Podcast.html",
+      "status": "PASS",
+      "detail": "HTTP 200"
+    },
+    {
+      "area": "http",
+      "item": "Projects.html",
+      "status": "PASS",
+      "detail": "HTTP 200"
+    },
+    {
+      "area": "http",
+      "item": "Quantum.html",
+      "status": "PASS",
+      "detail": "HTTP 200"
+    },
+    {
+      "area": "http",
+      "item": "about.html",
+      "status": "PASS",
+      "detail": "HTTP 200"
+    },
+    {
+      "area": "http",
+      "item": "ai.html",
+      "status": "PASS",
+      "detail": "HTTP 200"
+    },
+    {
+      "area": "http",
+      "item": "analysis.html",
+      "status": "PASS",
+      "detail": "HTTP 200"
+    },
+    {
+      "area": "http",
+      "item": "bashan.html",
+      "status": "PASS",
+      "detail": "HTTP 200"
+    },
+    {
+      "area": "http",
+      "item": "books.html",
+      "status": "PASS",
+      "detail": "HTTP 200"
+    },
+    {
+      "area": "http",
+      "item": "contact.html",
+      "status": "PASS",
+      "detail": "HTTP 200"
+    },
+    {
+      "area": "http",
+      "item": "framework.html",
+      "status": "PASS",
+      "detail": "HTTP 200"
+    },
+    {
+      "area": "http",
+      "item": "gase.html",
+      "status": "PASS",
+      "detail": "HTTP 200"
+    },
+    {
+      "area": "http",
+      "item": "index.html",
+      "status": "PASS",
+      "detail": "HTTP 200"
+    },
+    {
+      "area": "http",
+      "item": "license.html",
+      "status": "PASS",
+      "detail": "HTTP 200"
+    },
+    {
+      "area": "http",
+      "item": "papers.html",
+      "status": "PASS",
+      "detail": "HTTP 200"
+    },
+    {
+      "area": "http",
+      "item": "research.html",
+      "status": "PASS",
+      "detail": "HTTP 200"
+    },
+    {
+      "area": "http",
+      "item": "school.html",
+      "status": "PASS",
+      "detail": "HTTP 200"
+    },
+    {
+      "area": "http",
+      "item": "scrolls.html",
+      "status": "PASS",
+      "detail": "HTTP 200"
+    },
+    {
+      "area": "http",
+      "item": "stateguard.html",
+      "status": "PASS",
+      "detail": "HTTP 200"
+    },
+    {
+      "area": "http",
+      "item": "technologies.html",
+      "status": "PASS",
+      "detail": "HTTP 200"
+    },
+    {
+      "area": "assets",
+      "item": "fonts/Amiri-Regular.ttf",
+      "status": "PASS",
+      "detail": "431116 bytes"
+    },
+    {
+      "area": "assets",
+      "item": "fonts/OFL.txt",
+      "status": "PASS",
+      "detail": "4389 bytes"
+    },
+    {
+      "area": "assets",
+      "item": "img/bassam-founder.jpg",
+      "status": "PASS",
+      "detail": "202155 bytes"
+    },
+    {
+      "area": "assets",
+      "item": "alk-academic.css",
+      "status": "PASS",
+      "detail": "2344 bytes"
+    },
+    {
+      "area": "assets",
+      "item": "alk-academic.js",
+      "status": "PASS",
+      "detail": "13373 bytes"
+    },
+    {
+      "area": "assets",
+      "item": "zenodo-library.js",
+      "status": "PASS",
+      "detail": "2099 bytes"
+    },
+    {
+      "area": "assets",
+      "item": "sitemap.xml",
+      "status": "PASS",
+      "detail": "2457 bytes"
+    },
+    {
+      "area": "assets",
+      "item": "robots.txt",
+      "status": "PASS",
+      "detail": "70 bytes"
+    },
+    {
+      "area": "design",
+      "item": "Amiri @font-face points to local font",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "area": "design",
+      "item": "gold navigation and heading accent",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "area": "design",
+      "item": "colored radar bubble palette",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "area": "design",
+      "item": "homepage radar structure",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "area": "design",
+      "item": "analysis colored bubble markup",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "area": "design",
+      "item": "personal photo source",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "area": "javascript",
+      "item": "alk-academic.js syntax",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "area": "navigation",
+      "item": "normalize ./ and query internal .html links",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "area": "navigation",
+      "item": "set html lang for pages using any language block",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "area": "seo",
+      "item": "translated metadata map for all HTML routes",
+      "status": "PASS",
+      "detail": "static source presence only; runtime rendering not measured"
+    },
+    {
+      "area": "zenodo",
+      "item": "read-only loader and cached fallback source",
+      "status": "PASS",
+      "detail": ""
+    }
+  ],
+  "not_run": [
+    "Rendered visual inspection in Cloud Browser",
+    "57 page-language UI render pairs",
+    "desktop/mobile viewport inspection",
+    "Amiri computed-font/render confirmation",
+    "radar animation and contrast in rendered page",
+    "navigation clicks and footer display",
+    "live Zenodo API response/fallback behavior",
+    "actual desktop/mobile screenshots"
+  ],
+  "browser_blocker": "Cloud Browser rejected observation of the environment-local URL. Policy explicitly prohibits reaching the same outcome through a different browser surface or raw CDP, so no UI screenshots or rendered claims are included.",
+  "scope_note": "Static source validation and local HTTP status checks only. Zenodo was checked for link and loader structure; a live API response was not verified."
+}
