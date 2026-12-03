@@ -11,3 +11,6 @@
 .blip-1{--pulse:#4edac7}.blip-2{--pulse:#739dff}.blip-3{--pulse:#b783ed}.blip-4{--pulse:#e88b79}
 @keyframes alkBubble{0%,100%{opacity:0;transform:scale(.5)}20%{opacity:.9;transform:scale(1)}65%{opacity:.25;transform:scale(2.8)}80%{opacity:0;transform:scale(4)}}
 @media(prefers-reduced-motion:reduce){.radar .blip,.radar-dot,.radar-sweep,.radar-center,.radar::before,.radar::after{animation:none!important}.radar .blip,.radar-dot{opacity:.8}}
+
+/* Keep the legacy header below the shared navigation instead of covering it. */
+.site-header{position:relative}

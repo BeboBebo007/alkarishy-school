@@ -1,0 +1,78 @@
+- navigation "Main navigation":
+  - link "الرئيسية":
+    - /url: /index.html?lang=ar
+  - link "المدرسة":
+    - /url: /school.html?lang=ar
+  - link "الأوراق العلمية":
+    - /url: /papers.html?lang=ar
+  - link "الكتب":
+    - /url: /books.html?lang=ar
+  - link "تقنيات ALK":
+    - /url: /technologies.html?lang=ar
+  - link "التواصل":
+    - /url: /contact.html?lang=ar
+  - generic "المزيد"
+  - link "العربية":
+    - /url: "?lang=ar"
+  - link "English":
+    - /url: "?lang=en"
+  - link "Deutsch":
+    - /url: "?lang=de"
+- article:
+  - heading "الأوراق العلمية" [level=2]
+  - paragraph: سجلات الأبحاث ومعرّفاتها الرقمية. الإيداع في المستودع لا يعني التحكيم العلمي.
+  - link "Zenodo · ICEPS-ALK":
+    - /url: https://zenodo.org/communities/iceps-alk/records
+  - text: ·
+  - link "ORCID":
+    - /url: https://orcid.org/0009-0009-7004-3640
+  - text: ·
+  - link "KTDI":
+    - /url: https://doi.org/10.5281/zenodo.18714193
+  - text: ·
+  - link "Decision Isolation":
+    - /url: https://zenodo.org/records/22861271
+  - text: ·
+  - link "Panteion discovery search":
+    - /url: https://panteion-search.seab.gr/EDS/Search?lookfor=%22Alkarishy%2C+Bassam%22&type=AllFields
+- banner:
+  - generic: 
+  - generic: ALK 🜂
+- main:
+  - paragraph: تعذر التحديث؛ الروابط المرجعية محفوظة أدناه.
+  - list
+  - heading "الأوراق البحثية" [level=1]
+  - paragraph: المساهمات العلمية والمنشورات
+  - paragraph: يعرض هذا القسم مجموعة مختارة من المساهمات البحثية التي تم نشرها ضمن منصات علمية مفتوحة.
+  - paragraph: تمثل هذه الأعمال مراحل مختلفة من تطور الإطار الفكري للمدرسة، وتعكس محاولات أولية لصياغة المفاهيم وتحويلها إلى نماذج قابلة للنقاش العلمي.
+  - paragraph: يتم اختيار المواد المعروضة بعناية لتقديم صورة عامة عن الاتجاه البحثي دون التوسع في التفاصيل التقنية.
+  - paragraph: للاطلاع على المواد الكاملة، يمكن زيارة المنصة المرتبطة بكل عمل.
+  - heading "المنشورات" [level=2]
+  - heading " نحو إطار تحليلي للأنظمة المعقدة" [level=3]:
+    - generic: 
+    - text: نحو إطار تحليلي للأنظمة المعقدة
+  - paragraph: دراسة نظرية تقدم إطاراً لفهم الأنظمة كعمليات ديناميكية مستمرة، مع التركيز على مفاهيم الاستقرار والانحراف والذاكرة.
+  - link "متاح على منصة Zenodo ":
+    - /url: https://zenodo.org/records/18601358
+    - text: متاح على منصة Zenodo
+    - generic: 
+  - heading " الاستقرار الديناميكي في الأنظمة المفتوحة" [level=3]:
+    - generic: 
+    - text: الاستقرار الديناميكي في الأنظمة المفتوحة
+  - paragraph: بحث يستكشف سلوك الأنظمة المفتوحة تحت تأثير البيئة، مع محاولة بناء نماذج تفسيرية لتحسين الاستقرار وتوجيه التطور.
+  - paragraph:
+    - generic: 
+    - text: قيد التحرير - سيتم النشر قريباً
+  - heading " الذاكرة وتشكّل الأنماط" [level=3]:
+    - generic: 
+    - text: الذاكرة وتشكّل الأنماط
+  - paragraph: دراسة العلاقة بين الذاكرة وتطور الأنظمة، مع تطبيقات محتملة في النماذج الإدراكية والأنظمة الرقمية.
+  - paragraph:
+    - generic: 
+    - text: قيد التحرير - سيتم النشر قريباً
+  - link "زيارة منصة Zenodo":
+    - /url: https://zenodo.org/records/18601358
+    - text: زيارة منصة Zenodo
+- contentinfo:
+  - paragraph: © ALK-🜂-2025 | مدرسة الوعي المتكامل
+  - paragraph: research@alkarishy.school

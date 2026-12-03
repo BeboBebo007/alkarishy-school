@@ -1,0 +1,60 @@
+[
+  {
+    "url": "https://books.apple.com/de/book/the-final-call-the-science-of-integrated-consciousness/id6755319405",
+    "status": 200,
+    "final_url": "https://books.apple.com/de/book/the-final-call-the-science-of-integrated-consciousness/id6755319405",
+    "content_type": "text/html"
+  },
+  {
+    "url": "https://doi.org/10.5281/zenodo.18714193",
+    "status": 200,
+    "final_url": "https://zenodo.org/records/18714193",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "url": "https://orcid.org/0009-0009-7004-3640",
+    "status": 200,
+    "final_url": "https://orcid.org/0009-0009-7004-3640",
+    "content_type": "text/html"
+  },
+  {
+    "url": "https://panteion-search.seab.gr/EDS/Search?lookfor=%22Alkarishy%2C+Bassam%22&type=AllFields",
+    "status": 200,
+    "final_url": "https://panteion-search.seab.gr/EDS/Search?lookfor=%22Alkarishy%2C+Bassam%22&type=AllFields",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "url": "https://www.kobo.com/nl/nl/ebook/b879wf7lKDWv9HJpv_C4BA",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://www.smashwords.com/books/view/1903122",
+    "status": 200,
+    "final_url": "https://www.smashwords.com/books/view/1903122",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=SYszvifyQbE",
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=SYszvifyQbE",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "url": "https://zenodo.org/communities/iceps-alk/records",
+    "status": 200,
+    "final_url": "https://zenodo.org/communities/iceps-alk/records",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "url": "https://zenodo.org/records/18601358",
+    "status": 200,
+    "final_url": "https://zenodo.org/records/18601358",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "url": "https://zenodo.org/records/22861271",
+    "status": 200,
+    "final_url": "https://zenodo.org/records/22861271",
+    "content_type": "text/html; charset=utf-8"
+  }
+]

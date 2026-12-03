@@ -1,0 +1,62 @@
+{
+  "task": "ALK–WEB–ACADEMIC–004 FINAL QA",
+  "date_berlin": "2026-12-03",
+  "branch": "development/alk-web-academic-001",
+  "starting_commit": "b2eb0ef3d524b6a8957a151642168809372f68df",
+  "browser": "Cloud Browser / Chrome",
+  "coverage": {
+    "pages": 19,
+    "languages": [
+      "ar",
+      "en",
+      "de"
+    ],
+    "frame_sizes": [
+      [
+        390,
+        844
+      ],
+      [
+        1280,
+        900
+      ]
+    ],
+    "rendered_combinations": 114,
+    "physical_mobile_device": false
+  },
+  "previous_static_checks": {
+    "passed": 271,
+    "rerun": false
+  },
+  "checks": {
+    "language_and_direction": "PASS",
+    "localized_title_description": "PASS",
+    "localized_existing_open_graph": "PASS",
+    "visible_h1": "PASS",
+    "amiri_computed_font_arabic": "PASS",
+    "founder_image_loaded": "PASS",
+    "radar_gold_and_five_colors": "PASS",
+    "radar_and_bubble_animation_changes": "PASS",
+    "header_navigation_no_overlap": "PASS",
+    "visible_content_fit": "PASS",
+    "mobile_more_navigation_and_language_retention": "PASS",
+    "zenodo_live_ar_en_de": "PASS",
+    "zenodo_cache_observed": "PASS",
+    "zenodo_fallback_observed_before_fix": "PASS",
+    "external_http_200": 9,
+    "external_abstain": 1
+  },
+  "zenodo_records": 17,
+  "excluded_measurements": "Closed details descendants can expose hypothetical rectangles in DOM measurement; manual open-menu visual inspection confirmed fit. Decorative rotating sweep rectangles intentionally extend beyond their clipped radar container. These are not visible content clipping.",
+  "limitations": [
+    "Responsive mobile frame, not Android/iOS device emulation.",
+    "Kobo returned HTTP 403 to read-only URL check; not classified as a broken link.",
+    "No browser-independent proof of physical font glyph selection; local font identity, computed font and Arabic screenshots were verified.",
+    "No search-engine indexing/ranking or crawler-without-JavaScript certification; canonical/hreflang are absent and were not added as speculative optimization."
+  ],
+  "operations": {
+    "merged_main": false,
+    "deployed": false,
+    "spend": 0
+  }
+}

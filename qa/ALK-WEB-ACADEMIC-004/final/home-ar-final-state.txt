@@ -1,0 +1,140 @@
+- navigation "Main navigation":
+  - link "الرئيسية":
+    - /url: /index.html?lang=ar
+  - link "المدرسة":
+    - /url: /school.html?lang=ar
+  - link "الأوراق العلمية":
+    - /url: /papers.html?lang=ar
+  - link "الكتب":
+    - /url: /books.html?lang=ar
+  - link "تقنيات ALK":
+    - /url: /technologies.html?lang=ar
+  - link "التواصل":
+    - /url: /contact.html?lang=ar
+  - generic "المزيد"
+  - link "العربية":
+    - /url: "?lang=ar"
+  - link "English":
+    - /url: "?lang=en"
+  - link "Deutsch":
+    - /url: "?lang=de"
+- banner:
+  - generic: 
+  - generic: △ ALK
+- main:
+  - article:
+    - heading "مدرسة الوعي المتكامل" [level=2]
+    - paragraph: استكشف الأوراق العلمية والكتب والابتكارات البرمجية.
+  - generic: مبادرة بحثية مستقلة
+  - heading "مدرسة الوعي المتكامل" [level=1]
+  - paragraph: إطار بحثي مستقل يستكشف الذكاء الاصطناعي والأنظمة المعقدة والذاكرة ومعمارية القرار والوعي والزمن والاستقرار الديناميكي.
+  - generic: 
+  - text: الذاكرة
+  - generic: 
+  - text: عزل القرار
+  - generic: 
+  - text: الاستقرار الديناميكي
+  - generic: 
+  - text: الذكاء التكيفي
+  - img "Bassam Alkarishy — Founder of the School of Integrated Consciousness"
+  - generic: المؤسس
+  - heading "بسام القريشي" [level=2]
+  - generic: مؤسس مدرسة الوعي المتكامل
+  - paragraph: بسام القريشي باحث مستقل يعمل في الذكاء الاصطناعي والأنظمة المعقدة والأنظمة التكيفية المعتمدة على الذاكرة والوعي والزمن والمعنى.
+  - paragraph:
+    - text: تشمل أبحاثه الإطار المفاهيمي لـ
+    - strong: عزل القرار
+    - text: و
+    - strong: استقلال القرار
+    - text: في أنظمة الذكاء الاصطناعي المعتمدة على الذاكرة.
+  - paragraph: تعمل مدرسة الوعي المتكامل إطارًا مستقلًا يربط البحث النظري والاستكشاف الحاسوبي والدراسة الموجهة نحو الأنظمة.
+  - link " ORCID":
+    - /url: https://orcid.org/0009-0009-7004-3640
+    - generic: 
+    - text: ORCID
+  - link " الورقة البحثية":
+    - /url: https://zenodo.org/records/22861271
+    - generic: 
+    - generic: الورقة البحثية
+  - heading "رادار الأبحاث" [level=2]
+  - paragraph: خريطة بصرية للاتجاهات البحثية الرئيسية التي تشكل المشهد العلمي للمدرسة حاليًا.
+  - heading "المجالات البحثية النشطة" [level=3]
+  - paragraph: يمثل الرادار اتجاهات بحثية مترابطة لا تخصصات منعزلة.
+  - list:
+    - listitem: الذكاء الاصطناعي والأنظمة المعتمدة على الذاكرة
+    - listitem: عزل القرار واستقلال القرار
+    - listitem: الأنظمة المعقدة والاستقرار الديناميكي
+    - listitem: الوعي والزمن والمعنى
+    - listitem: استكشاف الأنظمة الكمومية والمفتوحة
+  - heading "عزل القرار واستقلال القرار" [level=2]
+  - paragraph: "يمكن لأنظمة الذكاء الاصطناعي المعتمدة على الذاكرة أن تراكم السياق التاريخي عبر فترات طويلة. ويطرح ذلك سؤالًا بنيويًا: كيف يبقى القرار الحالي مستندًا إلى سياقه الراهن دون تأثر غير مبرر بتاريخ لا صلة له به؟"
+  - paragraph: يقدم إطار عزل القرار فصلًا مفاهيميًا بين اتخاذ القرار الحالي والمعلومات التاريخية التي لا يبررها السياق الراهن.
+  - generic: ذكاء اصطناعي معتمد على الذاكرة
+  - generic: سلامة الذكاء الاصطناعي
+  - generic: ذكاء اصطناعي جدير بالثقة
+  - generic: الأنظمة التكيفية
+  - generic: معمارية القرار
+  - link " اقرأ الورقة المفاهيمية":
+    - /url: https://zenodo.org/records/22861271
+    - generic: 
+    - generic: اقرأ الورقة المفاهيمية
+  - heading "المسارات البحثية" [level=2]
+  - paragraph: تدرس المدرسة الظواهر التكيفية المعقدة عبر مجالات مترابطة.
+  - link " الأنظمة المعقدة التحليل البنيوي والديناميكي للأنظمة المتطورة والاستقرار والانحراف والتفاعل.":
+    - /url: /analysis.html?lang=ar
+    - generic: 
+    - heading "الأنظمة المعقدة" [level=3]
+    - paragraph: التحليل البنيوي والديناميكي للأنظمة المتطورة والاستقرار والانحراف والتفاعل.
+  - link " الذكاء الاصطناعي الذكاء التكيفي المعتمد على الذاكرة ومعمارية القرار والذكاء الاصطناعي الجدير بالثقة.":
+    - /url: /ai.html?lang=ar
+    - generic: 
+    - heading "الذكاء الاصطناعي" [level=3]
+    - paragraph: الذكاء التكيفي المعتمد على الذاكرة ومعمارية القرار والذكاء الاصطناعي الجدير بالثقة.
+  - link " الأنظمة الكمومية بحث استكشافي في الاستقرار وتطور الحالة في الأنظمة الكمومية المفتوحة.":
+    - /url: /Quantum.html?lang=ar
+    - generic: 
+    - heading "الأنظمة الكمومية" [level=3]
+    - paragraph: بحث استكشافي في الاستقرار وتطور الحالة في الأنظمة الكمومية المفتوحة.
+  - heading "المدرسة" [level=2]
+  - paragraph: مدرسة الوعي المتكامل مبادرة بحثية مستقلة لدراسة كيفية تشكيل البنية والذاكرة والقرار والاستقرار والتفاعل والتغير للأنظمة التكيفية المعقدة عبر الزمن.
+  - heading "استكشف" [level=2]
+  - link " المؤسس":
+    - /url: "#founder"
+    - generic: 
+    - text: المؤسس
+  - link " المدرسة":
+    - /url: /school.html?lang=ar
+    - generic: 
+    - text: المدرسة
+  - link " الأوراق البحثية":
+    - /url: /papers.html?lang=ar
+    - generic: 
+    - text: الأوراق البحثية
+  - link " جميع المشاريع":
+    - /url: /Projects.html?lang=ar
+    - generic: 
+    - text: جميع المشاريع
+  - link " مركز الأبحاث":
+    - /url: /research.html?lang=ar
+    - generic: 
+    - text: مركز الأبحاث
+  - link " السلسلة الصوتية":
+    - /url: /Podcast.html?lang=ar
+    - generic: 
+    - text: السلسلة الصوتية
+  - link " Zenodo":
+    - /url: https://zenodo.org/records/22861271
+    - generic: 
+    - text: Zenodo
+  - link " ORCID":
+    - /url: https://orcid.org/0009-0009-7004-3640
+    - generic: 
+    - text: ORCID
+  - link " التواصل":
+    - /url: /contact.html?lang=ar
+    - generic: 
+    - text: التواصل
+- contentinfo:
+  - paragraph: © ALK-🜂-2025 | مدرسة الوعي المتكامل
+  - paragraph: "المؤسس: بسام القريشي"
+  - paragraph: research@alkarishy.school

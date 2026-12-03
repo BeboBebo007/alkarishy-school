@@ -1,0 +1,17 @@
+[
+  {
+    "action": "mobile More > Research",
+    "page": "research.html",
+    "lang": "de"
+  },
+  {
+    "action": "mobile Contact",
+    "page": "contact.html",
+    "lang": "de"
+  },
+  {
+    "action": "mobile English language link",
+    "page": "contact.html",
+    "lang": "en"
+  }
+]

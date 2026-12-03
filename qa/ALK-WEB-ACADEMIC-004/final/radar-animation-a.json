@@ -1,0 +1,39 @@
+{
+  "dots": [
+    {
+      "color": "rgb(78, 218, 199)",
+      "name": "alkBubble",
+      "opacity": "0.863674",
+      "transform": "matrix(1.10059, 0, 0, 1.10059, 0, 0)"
+    },
+    {
+      "color": "rgb(115, 157, 255)",
+      "name": "alkBubble",
+      "opacity": "0.863674",
+      "transform": "matrix(1.10059, 0, 0, 1.10059, 0, 0)"
+    },
+    {
+      "color": "rgb(183, 131, 237)",
+      "name": "alkBubble",
+      "opacity": "0.863674",
+      "transform": "matrix(1.10059, 0, 0, 1.10059, 0, 0)"
+    },
+    {
+      "color": "rgb(232, 139, 121)",
+      "name": "alkBubble",
+      "opacity": "0.863674",
+      "transform": "matrix(1.10059, 0, 0, 1.10059, 0, 0)"
+    },
+    {
+      "color": "rgb(228, 183, 92)",
+      "name": "alkBubble",
+      "opacity": "0.863674",
+      "transform": "matrix(1.10059, 0, 0, 1.10059, 0, 0)"
+    }
+  ],
+  "sweep": {
+    "duration": "12s",
+    "name": "radarSpin",
+    "transform": "matrix(0.425311, 0.905047, -0.905047, 0.425311, 0, 0)"
+  }
+}

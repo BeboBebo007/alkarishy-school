@@ -1,0 +1,4341 @@
+[
+  {
+    "route": "Podcast.html",
+    "requested": "ar",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "تسجيلات صوتية تشرح الأفكار والاتجاهات البحثية في الأنظمة المعقدة والذكاء الاصطناعي والأنظمة الكمومية.",
+    "dir": "rtl",
+    "font": "Amiri, \"Noto Naskh Arabic\", serif",
+    "footer": "© ALK-🜂-2025 | مدرسة الوعي المتكامل\n\nresearch@alkarishy.school",
+    "h1": [
+      "السلسلة التحليلية الصوتية"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "ar",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 375,
+    "title": "السلسلة الصوتية التحليلية | ALK",
+    "visibleLanguages": [
+      "ar"
+    ],
+    "width": 375
+  },
+  {
+    "route": "Projects.html",
+    "requested": "ar",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "عرض للمشاريع والمسارات البحثية في مدرسة الوعي المتكامل.",
+    "dir": "rtl",
+    "font": "Amiri, \"Noto Naskh Arabic\", serif",
+    "footer": "© ALK-🜂-2025 | مدرسة الوعي المتكامل\n\nresearch@alkarishy.school",
+    "h1": [
+      "المشاريع البحثية"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "ar",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 375,
+    "title": "المشاريع البحثية | ALK",
+    "visibleLanguages": [
+      "ar"
+    ],
+    "width": 375
+  },
+  {
+    "route": "Quantum.html",
+    "requested": "ar",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "استكشاف بحثي للاستقرار وتطور الحالات في الأنظمة الكمومية المفتوحة.",
+    "dir": "rtl",
+    "font": "Amiri, \"Noto Naskh Arabic\", serif",
+    "footer": "© ALK-🜂-2025 | مدرسة الوعي المتكامل\n\nresearch@alkarishy.school",
+    "h1": [
+      "الأنظمة الكمومية والاستقرار"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "ar",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 375,
+    "title": "الأبحاث الكمومية | ALK",
+    "visibleLanguages": [
+      "ar"
+    ],
+    "width": 375
+  },
+  {
+    "route": "about.html",
+    "requested": "ar",
+    "viewport": 390,
+    "clippedText": [
+      {
+        "cls": "",
+        "tag": "A",
+        "text": "الذكاء الاصطناعي"
+      },
+      {
+        "cls": "",
+        "tag": "A",
+        "text": "المشاريع"
+      },
+      {
+        "cls": "",
+        "tag": "A",
+        "text": "الأبحاث"
+      },
+      {
+        "cls": "",
+        "tag": "A",
+        "text": "البودكاست"
+      },
+      {
+        "cls": "",
+        "tag": "A",
+        "text": "الترخيص"
+      }
+    ],
+    "description": "الرؤية التأسيسية والمهمة والأفكار التي توجه مدرسة الوعي المتكامل.",
+    "dir": "rtl",
+    "font": "Amiri, \"Noto Naskh Arabic\", serif",
+    "footer": "© 2025 ALKARISHY – مدرسة الوعي المتكامل 🜂",
+    "h1": [
+      "عن مدرسة الوعي المتكامل"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "ar",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 375,
+    "title": "عن مدرسة الوعي المتكامل | ALK",
+    "visibleLanguages": [
+      "ar"
+    ],
+    "width": 375
+  },
+  {
+    "route": "ai.html",
+    "requested": "ar",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "أبحاث في الذكاء الاصطناعي المعتمد على الذاكرة ومعمارية القرار والأنظمة التكيفية.",
+    "dir": "rtl",
+    "font": "Amiri, \"Noto Naskh Arabic\", serif",
+    "footer": "© ALK-🜂-2025 | مدرسة الوعي المتكامل\n\nresearch@alkarishy.school",
+    "h1": [
+      "النماذج الإدراكية والذكاء الاصطناعي"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "ar",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 375,
+    "title": "الذكاء الاصطناعي والأنظمة التكيفية | ALK",
+    "visibleLanguages": [
+      "ar"
+    ],
+    "width": 375
+  },
+  {
+    "route": "analysis.html",
+    "requested": "ar",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "دراسة بنية الأنظمة المعقدة واستقرارها وانحرافها وتفاعلها عبر الزمن.",
+    "dir": "rtl",
+    "font": "Amiri, \"Noto Naskh Arabic\", serif",
+    "footer": "© ALK-🜂-2025 | مدرسة الوعي المتكامل\n\nresearch@alkarishy.school",
+    "h1": [
+      "تحليل الأنظمة المعقدة"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "ar",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 375,
+    "title": "تحليل الأنظمة المعقدة | ALK",
+    "visibleLanguages": [
+      "ar"
+    ],
+    "width": 375
+  },
+  {
+    "route": "bashan.html",
+    "requested": "ar",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "مشروع توثيقي لتثبيت لحظة وجود المعلومة أو الحدث الرقمي ضمن إطار مدرسة الوعي المتكامل.",
+    "dir": "rtl",
+    "font": "Amiri, \"Noto Naskh Arabic\", serif",
+    "footer": "© مدرسة الوعي المتكامل – ALK-🜂-2025\n\n“حين تُثبَّت الحقيقة في زمنها، لا تعود قابلة للإنكار.”",
+    "h1": [
+      "باشان"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "ar",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "ogDescription": "مشروع توثيقي لتثبيت لحظة وجود المعلومة أو الحدث الرقمي ضمن إطار مدرسة الوعي المتكامل.",
+    "ogTitle": "باشان: البصمة الزمنية للحقيقة الرقمية | ALK",
+    "scrollWidth": 375,
+    "title": "باشان: البصمة الزمنية للحقيقة الرقمية | ALK",
+    "visibleLanguages": [
+      "ar",
+      "ar",
+      "ar"
+    ],
+    "width": 375
+  },
+  {
+    "route": "books.html",
+    "requested": "ar",
+    "viewport": 390,
+    "clippedText": [
+      {
+        "cls": "",
+        "tag": "A",
+        "text": "الذكاء الاصطناعي"
+      },
+      {
+        "cls": "",
+        "tag": "A",
+        "text": "المشاريع"
+      },
+      {
+        "cls": "",
+        "tag": "A",
+        "text": "الأبحاث"
+      },
+      {
+        "cls": "",
+        "tag": "A",
+        "text": "البودكاست"
+      },
+      {
+        "cls": "",
+        "tag": "A",
+        "text": "الترخيص"
+      }
+    ],
+    "description": "مكتبة كتب ومخطوطات مدرسة الوعي المتكامل ومشاريعها الفلسفية والعلمية.",
+    "dir": "rtl",
+    "font": "Amiri, \"Noto Naskh Arabic\", serif",
+    "footer": "© 2025 ALKARISHY – مدرسة الوعي المتكامل 🜂",
+    "h1": [
+      "كتب مدرسة الوعي المتكامل"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "ar",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 375,
+    "title": "كتب مدرسة الوعي المتكامل | ALK",
+    "visibleLanguages": [
+      "ar",
+      "ar"
+    ],
+    "width": 375
+  },
+  {
+    "route": "contact.html",
+    "requested": "ar",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "معلومات التواصل والاستفسارات المتعلقة بالأبحاث والتعاون مع مدرسة الوعي المتكامل.",
+    "dir": "rtl",
+    "font": "Amiri, \"Noto Naskh Arabic\", serif",
+    "footer": "© ALK-🜂-2025 | مدرسة الوعي المتكامل\n\nresearch@alkarishy.school",
+    "h1": [
+      "التواصل"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "ar",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 375,
+    "title": "التواصل مع مدرسة الوعي المتكامل | ALK",
+    "visibleLanguages": [
+      "ar"
+    ],
+    "width": 375
+  },
+  {
+    "route": "framework.html",
+    "requested": "ar",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "عرض الإطار المفاهيمي لمعمارية التحكم الموحدة وتطبيقاتها البحثية.",
+    "dir": "rtl",
+    "font": "Amiri, \"Noto Naskh Arabic\", serif",
+    "footer": "© ALK-🜂-2025",
+    "h1": [
+      "Unified Control Architecture"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "ar",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 375,
+    "title": "معمارية التحكم الموحدة | ALK",
+    "visibleLanguages": [
+      "ar"
+    ],
+    "width": 375
+  },
+  {
+    "route": "gase.html",
+    "requested": "ar",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "نموذج أولي لتنظيم تنفيذ الوكلاء البرمجيين ضمن حدود تشغيلية وسجلات تدقيق.",
+    "dir": "rtl",
+    "font": "Amiri, \"Noto Naskh Arabic\", serif",
+    "footer": "© ALK · Bassam Alkarishy",
+    "h1": [
+      "بوابة GASE"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "ar",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 390,
+    "title": "بوابة GASE | ALK",
+    "visibleLanguages": [
+      "ar"
+    ],
+    "width": 390
+  },
+  {
+    "route": "index.html",
+    "requested": "ar",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "إطار بحثي مستقل يستكشف الذكاء الاصطناعي والأنظمة المعقدة والذاكرة والوعي والزمن.",
+    "dir": "rtl",
+    "font": "Amiri, \"Noto Naskh Arabic\", serif",
+    "footer": "© ALK-🜂-2025 | مدرسة الوعي المتكامل\n\nالمؤسس: بسام القريشي\n\nresearch@alkarishy.school",
+    "h1": [
+      "مدرسة الوعي المتكامل"
+    ],
+    "headerOverlap": false,
+    "images": [
+      {
+        "src": "./img/bassam-founder.jpg",
+        "width": 761
+      }
+    ],
+    "lang": "ar",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "ogDescription": "إطار بحثي مستقل يستكشف الذكاء الاصطناعي والأنظمة المعقدة والذاكرة والوعي والزمن.",
+    "ogTitle": "مدرسة الوعي المتكامل | بسام القريشي",
+    "scrollWidth": 383,
+    "title": "مدرسة الوعي المتكامل | بسام القريشي",
+    "visibleLanguages": [
+      "ar"
+    ],
+    "width": 375
+  },
+  {
+    "route": "license.html",
+    "requested": "ar",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "معلومات التراخيص وشروط استخدام مواد مدرسة الوعي المتكامل.",
+    "dir": "rtl",
+    "font": "Amiri, \"Noto Naskh Arabic\", serif",
+    "h1": [
+      "صفحة التراخيص — ALK 🜂"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "ar",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 375,
+    "title": "التراخيص | ALK",
+    "visibleLanguages": [
+      "ar"
+    ],
+    "width": 375
+  },
+  {
+    "route": "papers.html",
+    "requested": "ar",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "سجلات الأبحاث والمنشورات العلمية ومعرّفاتها الرقمية وروابط Zenodo.",
+    "dir": "rtl",
+    "font": "Amiri, \"Noto Naskh Arabic\", serif",
+    "footer": "© ALK-🜂-2025 | مدرسة الوعي المتكامل\n\nresearch@alkarishy.school",
+    "h1": [
+      "الأوراق البحثية"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "ar",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 375,
+    "title": "الأوراق البحثية والمنشورات العلمية | ALK",
+    "visibleLanguages": [
+      "ar",
+      "ar"
+    ],
+    "width": 375
+  },
+  {
+    "route": "research.html",
+    "requested": "ar",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "عرض الاتجاهات البحثية في مدرسة الوعي المتكامل والنصوص التاريخية المرتبطة بها.",
+    "dir": "rtl",
+    "font": "Amiri, \"Noto Naskh Arabic\", serif",
+    "footer": "© 2025 ALK — Bassam Alkarishy",
+    "h1": [
+      "الاتجاهات البحثية"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "ar",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 375,
+    "title": "الاتجاهات البحثية | ALK",
+    "visibleLanguages": [
+      "ar"
+    ],
+    "width": 375
+  },
+  {
+    "route": "school.html",
+    "requested": "ar",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "تعرف إلى المدرسة ومجالاتها البحثية ورؤيتها للأنظمة المعقدة والذكاء الاصطناعي والكم.",
+    "dir": "rtl",
+    "font": "Amiri, \"Noto Naskh Arabic\", serif",
+    "footer": "© ALK-🜂-2025 | مدرسة الوعي المتكامل\n\nresearch@alkarishy.school",
+    "h1": [
+      "حول مدرسة الوعي المتكامل"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "ar",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 375,
+    "title": "مدرسة الوعي المتكامل | ALK",
+    "visibleLanguages": [
+      "ar"
+    ],
+    "width": 375
+  },
+  {
+    "route": "scrolls.html",
+    "requested": "ar",
+    "viewport": 390,
+    "clippedText": [
+      {
+        "cls": "",
+        "tag": "A",
+        "text": "الذكاء الاصطناعي"
+      },
+      {
+        "cls": "",
+        "tag": "A",
+        "text": "المشاريع"
+      },
+      {
+        "cls": "",
+        "tag": "A",
+        "text": "الأبحاث"
+      },
+      {
+        "cls": "",
+        "tag": "A",
+        "text": "البودكاست"
+      },
+      {
+        "cls": "",
+        "tag": "A",
+        "text": "الترخيص"
+      }
+    ],
+    "description": "نصوص وأسفار فلسفية وروحية ضمن مشروع مدرسة الوعي المتكامل.",
+    "dir": "rtl",
+    "font": "Amiri, \"Noto Naskh Arabic\", serif",
+    "footer": "© 2025 ALKARISHY – مدرسة الوعي المتكامل 🜂",
+    "h1": [
+      "أسفار مدرسة الوعي المتكامل"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "ar",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 375,
+    "title": "أسفار مدرسة الوعي المتكامل | ALK",
+    "visibleLanguages": [
+      "ar"
+    ],
+    "width": 375
+  },
+  {
+    "route": "stateguard.html",
+    "requested": "ar",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "نموذج برمجي أولي لسلامة المعاملات والتفويض والتعامل مع إلغاء الصلاحيات.",
+    "dir": "rtl",
+    "font": "Amiri, \"Noto Naskh Arabic\", serif",
+    "footer": "© ALK · Bassam Alkarishy",
+    "h1": [
+      "StateGuard"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "ar",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 390,
+    "title": "StateGuard | ALK",
+    "visibleLanguages": [
+      "ar"
+    ],
+    "width": 390
+  },
+  {
+    "route": "technologies.html",
+    "requested": "ar",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "ابتكارات برمجية مستقلة للتقييم والاستفسار عن الترخيص، دون ادعاء اعتماد للإنتاج.",
+    "dir": "rtl",
+    "font": "Amiri, \"Noto Naskh Arabic\", serif",
+    "footer": "© ALK · Bassam Alkarishy",
+    "h1": [
+      "تقنيات ALK"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "ar",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 375,
+    "title": "تقنيات ALK | ALK",
+    "visibleLanguages": [
+      "ar"
+    ],
+    "width": 375
+  },
+  {
+    "route": "Podcast.html",
+    "requested": "en",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "Audio recordings explain research ideas in complex systems, artificial intelligence and quantum systems.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK-🜂-2025 | School of Integrated Consciousness\n\nresearch@alkarishy.school",
+    "h1": [
+      "Analytical audio series"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "en",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 375,
+    "title": "Analytical audio series | ALK",
+    "visibleLanguages": [
+      "en"
+    ],
+    "width": 375
+  },
+  {
+    "route": "Projects.html",
+    "requested": "en",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "An overview of research projects and workstreams at the School of Integrated Consciousness.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK-🜂-2025 | School of Integrated Consciousness\n\nresearch@alkarishy.school",
+    "h1": [
+      "Research projects"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "en",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 375,
+    "title": "Research projects | ALK",
+    "visibleLanguages": [
+      "en"
+    ],
+    "width": 375
+  },
+  {
+    "route": "Quantum.html",
+    "requested": "en",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "Exploratory research into stability and state evolution in open quantum systems.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK-🜂-2025 | School of Integrated Consciousness\n\nresearch@alkarishy.school",
+    "h1": [
+      "Quantum systems and stability"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "en",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 375,
+    "title": "Quantum research | ALK",
+    "visibleLanguages": [
+      "en"
+    ],
+    "width": 375
+  },
+  {
+    "route": "about.html",
+    "requested": "en",
+    "viewport": 390,
+    "clippedText": [
+      {
+        "cls": "",
+        "tag": "A",
+        "text": "Systems"
+      },
+      {
+        "cls": "",
+        "tag": "A",
+        "text": "Quantum"
+      },
+      {
+        "cls": "",
+        "tag": "A",
+        "text": "Projects"
+      },
+      {
+        "cls": "",
+        "tag": "A",
+        "text": "Research"
+      },
+      {
+        "cls": "",
+        "tag": "A",
+        "text": "Podcast"
+      },
+      {
+        "cls": "",
+        "tag": "A",
+        "text": "Framework"
+      }
+    ],
+    "description": "The founding vision, mission and ideas guiding the School of Integrated Consciousness.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© 2025 ALKARISHY – School of Integrated Consciousness 🜂",
+    "h1": [
+      "About the School of Integrated Consciousness"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "en",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 375,
+    "title": "About the School of Integrated Consciousness | ALK",
+    "visibleLanguages": [
+      "en"
+    ],
+    "width": 375
+  },
+  {
+    "route": "ai.html",
+    "requested": "en",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "Research on memory-driven AI, decision architecture and adaptive systems.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK-🜂-2025 | School of Integrated Consciousness\n\nresearch@alkarishy.school",
+    "h1": [
+      "Cognitive models and artificial intelligence"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "en",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 375,
+    "title": "Artificial intelligence and adaptive systems | ALK",
+    "visibleLanguages": [
+      "en"
+    ],
+    "width": 375
+  },
+  {
+    "route": "analysis.html",
+    "requested": "en",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "Study of structure, stability, drift and interaction in complex systems over time.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK-🜂-2025 | School of Integrated Consciousness\n\nresearch@alkarishy.school",
+    "h1": [
+      "Complex systems analysis"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "en",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 375,
+    "title": "Complex systems analysis | ALK",
+    "visibleLanguages": [
+      "en"
+    ],
+    "width": 375
+  },
+  {
+    "route": "bashan.html",
+    "requested": "en",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "A documentation project for establishing when digital information or an event first existed.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© School of Integrated Consciousness – ALK-🜂-2025\n\n“When truth is anchored in its time, it can no longer be denied.”",
+    "h1": [
+      "Bashan — The temporal imprint of digital truth"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "en",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "ogDescription": "A documentation project for establishing when digital information or an event first existed.",
+    "ogTitle": "Bashan: timestamping digital evidence | ALK",
+    "scrollWidth": 375,
+    "title": "Bashan: timestamping digital evidence | ALK",
+    "visibleLanguages": [
+      "en"
+    ],
+    "width": 375
+  },
+  {
+    "route": "books.html",
+    "requested": "en",
+    "viewport": 390,
+    "clippedText": [
+      {
+        "cls": "",
+        "tag": "A",
+        "text": "Systems"
+      },
+      {
+        "cls": "",
+        "tag": "A",
+        "text": "Quantum"
+      },
+      {
+        "cls": "",
+        "tag": "A",
+        "text": "Projects"
+      },
+      {
+        "cls": "",
+        "tag": "A",
+        "text": "Research"
+      },
+      {
+        "cls": "",
+        "tag": "A",
+        "text": "Podcast"
+      },
+      {
+        "cls": "",
+        "tag": "A",
+        "text": "Framework"
+      }
+    ],
+    "description": "Books and manuscripts from the philosophical and scientific projects of the School of Integrated Consciousness.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© 2025 ALKARISHY – School of Integrated Consciousness 🜂",
+    "h1": [
+      "Books of the School of Integrated Consciousness"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "en",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 375,
+    "title": "Books of the School of Integrated Consciousness | ALK",
+    "visibleLanguages": [
+      "en",
+      "en"
+    ],
+    "width": 375
+  },
+  {
+    "route": "contact.html",
+    "requested": "en",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "Contact information and inquiries about research and collaboration with the School of Integrated Consciousness.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK-🜂-2025 | School of Integrated Consciousness\n\nresearch@alkarishy.school",
+    "h1": [
+      "Contact"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "en",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 390,
+    "title": "Contact the School of Integrated Consciousness | ALK",
+    "visibleLanguages": [
+      "en"
+    ],
+    "width": 390
+  },
+  {
+    "route": "framework.html",
+    "requested": "en",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "An overview of the unified control architecture and its research applications.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK-🜂-2025",
+    "h1": [
+      "Unified Control Architecture"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "en",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 375,
+    "title": "Unified control architecture | ALK",
+    "visibleLanguages": [
+      "en"
+    ],
+    "width": 375
+  },
+  {
+    "route": "gase.html",
+    "requested": "en",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "A prototype for governed software-agent execution with operational limits and audit records.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK · Bassam Alkarishy",
+    "h1": [
+      "GASE Gateway"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "en",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 390,
+    "title": "GASE Gateway | ALK",
+    "visibleLanguages": [
+      "en"
+    ],
+    "width": 390
+  },
+  {
+    "route": "index.html",
+    "requested": "en",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "An independent research framework exploring artificial intelligence, complex systems, memory, consciousness and time.",
+    "dir": "ltr",
+    "font": "Georgia, serif",
+    "footer": "© ALK-🜂-2025 | School of Integrated Consciousness\n\nFounder: Bassam Alkarishy\n\nresearch@alkarishy.school",
+    "h1": [
+      "School of Integrated Consciousness"
+    ],
+    "headerOverlap": false,
+    "images": [
+      {
+        "src": "./img/bassam-founder.jpg",
+        "width": 761
+      }
+    ],
+    "lang": "en",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "ogDescription": "An independent research framework exploring artificial intelligence, complex systems, memory, consciousness and time.",
+    "ogTitle": "School of Integrated Consciousness | Bassam Alkarishy",
+    "scrollWidth": 383,
+    "title": "School of Integrated Consciousness | Bassam Alkarishy",
+    "visibleLanguages": [
+      "en"
+    ],
+    "width": 375
+  },
+  {
+    "route": "license.html",
+    "requested": "en",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "Licensing information and terms for materials from the School of Integrated Consciousness.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "h1": [
+      "Licensing — ALK 🜂"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "en",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 375,
+    "title": "Licensing | ALK",
+    "visibleLanguages": [
+      "en"
+    ],
+    "width": 375
+  },
+  {
+    "route": "papers.html",
+    "requested": "en",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "Research records, scientific publications, persistent identifiers and Zenodo links.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK-🜂-2025 | School of Integrated Consciousness\n\nresearch@alkarishy.school",
+    "h1": [
+      "Research papers"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "en",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 375,
+    "title": "Research papers and scientific publications | ALK",
+    "visibleLanguages": [
+      "en",
+      "en"
+    ],
+    "width": 375
+  },
+  {
+    "route": "research.html",
+    "requested": "en",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "An overview of research directions at the School of Integrated Consciousness and related historical texts.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© 2025 ALK — Bassam Alkarishy",
+    "h1": [
+      "Research directions"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "en",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 375,
+    "title": "Research directions | ALK",
+    "visibleLanguages": [
+      "en"
+    ],
+    "width": 375
+  },
+  {
+    "route": "school.html",
+    "requested": "en",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "Explore the school and its research in complex systems, artificial intelligence and quantum systems.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK-🜂-2025 | School of Integrated Consciousness\n\nresearch@alkarishy.school",
+    "h1": [
+      "About the School of Integrated Consciousness"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "en",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 375,
+    "title": "School of Integrated Consciousness | ALK",
+    "visibleLanguages": [
+      "en"
+    ],
+    "width": 375
+  },
+  {
+    "route": "scrolls.html",
+    "requested": "en",
+    "viewport": 390,
+    "clippedText": [
+      {
+        "cls": "",
+        "tag": "A",
+        "text": "Systems"
+      },
+      {
+        "cls": "",
+        "tag": "A",
+        "text": "Quantum"
+      },
+      {
+        "cls": "",
+        "tag": "A",
+        "text": "Projects"
+      },
+      {
+        "cls": "",
+        "tag": "A",
+        "text": "Research"
+      },
+      {
+        "cls": "",
+        "tag": "A",
+        "text": "Podcast"
+      },
+      {
+        "cls": "",
+        "tag": "A",
+        "text": "Framework"
+      }
+    ],
+    "description": "Philosophical and spiritual texts from the School of Integrated Consciousness project.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© 2025 ALKARISHY – School of Integrated Consciousness 🜂",
+    "h1": [
+      "Scrolls of the School of Integrated Consciousness"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "en",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 375,
+    "title": "Scrolls of the School of Integrated Consciousness | ALK",
+    "visibleLanguages": [
+      "en"
+    ],
+    "width": 375
+  },
+  {
+    "route": "stateguard.html",
+    "requested": "en",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "A software prototype for transaction and authorization integrity, including revocation handling.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK · Bassam Alkarishy",
+    "h1": [
+      "StateGuard"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "en",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 390,
+    "title": "StateGuard | ALK",
+    "visibleLanguages": [
+      "en"
+    ],
+    "width": 390
+  },
+  {
+    "route": "technologies.html",
+    "requested": "en",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "Independent software innovations for evaluation and licensing inquiries, without production-certification claims.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK · Bassam Alkarishy",
+    "h1": [
+      "ALK Technologies"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "en",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 375,
+    "title": "ALK Technologies | ALK",
+    "visibleLanguages": [
+      "en"
+    ],
+    "width": 375
+  },
+  {
+    "route": "Podcast.html",
+    "requested": "de",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "Audioaufnahmen erläutern Forschungsideen zu komplexen Systemen, künstlicher Intelligenz und Quantensystemen.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK-🜂-2025 | Schule des integrierten Bewusstseins\n\nresearch@alkarishy.school",
+    "h1": [
+      "Analytische Audioreihe"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "de",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 375,
+    "title": "Analytische Audioreihe | ALK",
+    "visibleLanguages": [
+      "de"
+    ],
+    "width": 375
+  },
+  {
+    "route": "Projects.html",
+    "requested": "de",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "Ein Überblick über Forschungsprojekte und Arbeitsbereiche der Schule des integrierten Bewusstseins.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK-🜂-2025 | Schule des integrierten Bewusstseins\n\nresearch@alkarishy.school",
+    "h1": [
+      "Forschungsprojekte"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "de",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 375,
+    "title": "Forschungsprojekte | ALK",
+    "visibleLanguages": [
+      "de"
+    ],
+    "width": 375
+  },
+  {
+    "route": "Quantum.html",
+    "requested": "de",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "Explorative Forschung zu Stabilität und Zustandsentwicklung in offenen Quantensystemen.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK-🜂-2025 | Schule des integrierten Bewusstseins\n\nresearch@alkarishy.school",
+    "h1": [
+      "Quantensysteme und Stabilität"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "de",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 375,
+    "title": "Quantenforschung | ALK",
+    "visibleLanguages": [
+      "de"
+    ],
+    "width": 375
+  },
+  {
+    "route": "about.html",
+    "requested": "de",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "Gründungsvision, Auftrag und Leitgedanken der Schule des integrierten Bewusstseins.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© 2025 ALKARISHY – Schule des integrierten Bewusstseins 🜂",
+    "h1": [
+      "Über die Schule des integrierten Bewusstseins"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "de",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 375,
+    "title": "Über die Schule des integrierten Bewusstseins | ALK",
+    "visibleLanguages": [
+      "de"
+    ],
+    "width": 375
+  },
+  {
+    "route": "ai.html",
+    "requested": "de",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "Forschung zu gedächtnisbasierter KI, Entscheidungsarchitektur und adaptiven Systemen.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK-🜂-2025 | Schule des integrierten Bewusstseins\n\nresearch@alkarishy.school",
+    "h1": [
+      "Kognitive Modelle und künstliche Intelligenz"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "de",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 375,
+    "title": "Künstliche Intelligenz und adaptive Systeme | ALK",
+    "visibleLanguages": [
+      "de"
+    ],
+    "width": 375
+  },
+  {
+    "route": "analysis.html",
+    "requested": "de",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "Untersuchung von Struktur, Stabilität, Drift und Wechselwirkungen komplexer Systeme im Zeitverlauf.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK-🜂-2025 | Schule des integrierten Bewusstseins\n\nresearch@alkarishy.school",
+    "h1": [
+      "Analyse komplexer Systeme"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "de",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 375,
+    "title": "Analyse komplexer Systeme | ALK",
+    "visibleLanguages": [
+      "de"
+    ],
+    "width": 375
+  },
+  {
+    "route": "bashan.html",
+    "requested": "de",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "Ein Dokumentationsprojekt zur Feststellung, wann digitale Informationen oder Ereignisse erstmals vorlagen.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© Schule des integrierten Bewusstseins – ALK-🜂-2025\n\n„Wenn Wahrheit in ihrer Zeit verankert ist, kann sie nicht mehr geleugnet werden.“",
+    "h1": [
+      "Bashan — Der zeitliche Fingerabdruck digitaler Wahrheit"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "de",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "ogDescription": "Ein Dokumentationsprojekt zur Feststellung, wann digitale Informationen oder Ereignisse erstmals vorlagen.",
+    "ogTitle": "Bashan: Zeitnachweis digitaler Informationen | ALK",
+    "scrollWidth": 375,
+    "title": "Bashan: Zeitnachweis digitaler Informationen | ALK",
+    "visibleLanguages": [
+      "de"
+    ],
+    "width": 375
+  },
+  {
+    "route": "books.html",
+    "requested": "de",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "Bücher und Manuskripte aus den philosophischen und wissenschaftlichen Projekten der Schule.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© 2025 ALKARISHY – Schule des integrierten Bewusstseins 🜂",
+    "h1": [
+      "Bücher der Schule des integrierten Bewusstseins"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "de",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 375,
+    "title": "Bücher der Schule des integrierten Bewusstseins | ALK",
+    "visibleLanguages": [
+      "de",
+      "de"
+    ],
+    "width": 375
+  },
+  {
+    "route": "contact.html",
+    "requested": "de",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "Kontaktinformationen und Anfragen zu Forschung und Zusammenarbeit mit der Schule des integrierten Bewusstseins.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK-🜂-2025 | Schule des integrierten Bewusstseins\n\nresearch@alkarishy.school",
+    "h1": [
+      "Kontakt"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "de",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 390,
+    "title": "Kontakt zur Schule des integrierten Bewusstseins | ALK",
+    "visibleLanguages": [
+      "de"
+    ],
+    "width": 390
+  },
+  {
+    "route": "framework.html",
+    "requested": "de",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "Ein Überblick über die einheitliche Kontrollarchitektur und ihre Forschungsanwendungen.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK-🜂-2025",
+    "h1": [
+      "Unified Control Architecture"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "de",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 375,
+    "title": "Einheitliche Kontrollarchitektur | ALK",
+    "visibleLanguages": [
+      "de"
+    ],
+    "width": 375
+  },
+  {
+    "route": "gase.html",
+    "requested": "de",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "Ein Prototyp zur kontrollierten Ausführung von Softwareagenten mit Betriebsgrenzen und Auditprotokollen.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK · Bassam Alkarishy",
+    "h1": [
+      "GASE Gateway"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "de",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 390,
+    "title": "GASE Gateway | ALK",
+    "visibleLanguages": [
+      "de"
+    ],
+    "width": 390
+  },
+  {
+    "route": "index.html",
+    "requested": "de",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "Ein unabhängiger Forschungsrahmen zu künstlicher Intelligenz, komplexen Systemen, Gedächtnis, Bewusstsein und Zeit.",
+    "dir": "ltr",
+    "font": "Georgia, serif",
+    "footer": "© ALK-🜂-2025 | Schule des integrierten Bewusstseins\n\nGründer: Bassam Alkarishy\n\nresearch@alkarishy.school",
+    "h1": [
+      "Schule des integrierten Bewusstseins"
+    ],
+    "headerOverlap": false,
+    "images": [
+      {
+        "src": "./img/bassam-founder.jpg",
+        "width": 761
+      }
+    ],
+    "lang": "de",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "ogDescription": "Ein unabhängiger Forschungsrahmen zu künstlicher Intelligenz, komplexen Systemen, Gedächtnis, Bewusstsein und Zeit.",
+    "ogTitle": "Schule des integrierten Bewusstseins | Bassam Alkarishy",
+    "scrollWidth": 383,
+    "title": "Schule des integrierten Bewusstseins | Bassam Alkarishy",
+    "visibleLanguages": [
+      "de"
+    ],
+    "width": 375
+  },
+  {
+    "route": "license.html",
+    "requested": "de",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "Lizenzinformationen und Nutzungsbedingungen für Materialien der Schule des integrierten Bewusstseins.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "h1": [
+      "Lizenzierung — ALK 🜂"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "de",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 375,
+    "title": "Lizenzen | ALK",
+    "visibleLanguages": [
+      "de"
+    ],
+    "width": 375
+  },
+  {
+    "route": "papers.html",
+    "requested": "de",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "Forschungsnachweise, wissenschaftliche Publikationen, persistente Kennungen und Zenodo-Links.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK-🜂-2025 | Schule des integrierten Bewusstseins\n\nresearch@alkarishy.school",
+    "h1": [
+      "Forschungsarbeiten"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "de",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 375,
+    "title": "Forschungsarbeiten und wissenschaftliche Publikationen | ALK",
+    "visibleLanguages": [
+      "de",
+      "de"
+    ],
+    "width": 375
+  },
+  {
+    "route": "research.html",
+    "requested": "de",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "Ein Überblick über die Forschungsrichtungen der Schule des integrierten Bewusstseins und zugehörige historische Texte.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© 2025 ALK — Bassam Alkarishy",
+    "h1": [
+      "Forschungsrichtungen"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "de",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 375,
+    "title": "Forschungsrichtungen | ALK",
+    "visibleLanguages": [
+      "de"
+    ],
+    "width": 375
+  },
+  {
+    "route": "school.html",
+    "requested": "de",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "Die Schule und ihre Forschung zu komplexen Systemen, künstlicher Intelligenz und Quantensystemen.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK-🜂-2025 | Schule des integrierten Bewusstseins\n\nresearch@alkarishy.school",
+    "h1": [
+      "Über die Schule des integrierten Bewusstseins"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "de",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 375,
+    "title": "Schule des integrierten Bewusstseins | ALK",
+    "visibleLanguages": [
+      "de"
+    ],
+    "width": 375
+  },
+  {
+    "route": "scrolls.html",
+    "requested": "de",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "Philosophische und spirituelle Texte aus dem Projekt der Schule des integrierten Bewusstseins.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© 2025 ALKARISHY – Schule des integrierten Bewusstseins 🜂",
+    "h1": [
+      "Schriften der Schule des integrierten Bewusstseins"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "de",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 375,
+    "title": "Schriften der Schule des integrierten Bewusstseins | ALK",
+    "visibleLanguages": [
+      "de"
+    ],
+    "width": 375
+  },
+  {
+    "route": "stateguard.html",
+    "requested": "de",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "Ein Softwareprototyp zur Integrität von Transaktionen und Autorisierung, einschließlich Widerruf.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK · Bassam Alkarishy",
+    "h1": [
+      "StateGuard"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "de",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 390,
+    "title": "StateGuard | ALK",
+    "visibleLanguages": [
+      "de"
+    ],
+    "width": 390
+  },
+  {
+    "route": "technologies.html",
+    "requested": "de",
+    "viewport": 390,
+    "clippedText": [],
+    "description": "Unabhängige Softwareinnovationen zur Evaluierung und Lizenzanfrage, ohne Anspruch auf Produktionszertifizierung.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK · Bassam Alkarishy",
+    "h1": [
+      "ALK Technologies"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "de",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 375,
+    "title": "ALK Technologies | ALK",
+    "visibleLanguages": [
+      "de"
+    ],
+    "width": 375
+  },
+  {
+    "route": "Podcast.html",
+    "requested": "ar",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "تسجيلات صوتية تشرح الأفكار والاتجاهات البحثية في الأنظمة المعقدة والذكاء الاصطناعي والأنظمة الكمومية.",
+    "dir": "rtl",
+    "font": "Amiri, \"Noto Naskh Arabic\", serif",
+    "footer": "© ALK-🜂-2025 | مدرسة الوعي المتكامل\n\nresearch@alkarishy.school",
+    "h1": [
+      "السلسلة التحليلية الصوتية"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "ar",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1265,
+    "title": "السلسلة الصوتية التحليلية | ALK",
+    "visibleLanguages": [
+      "ar"
+    ],
+    "width": 1265
+  },
+  {
+    "route": "Projects.html",
+    "requested": "ar",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "عرض للمشاريع والمسارات البحثية في مدرسة الوعي المتكامل.",
+    "dir": "rtl",
+    "font": "Amiri, \"Noto Naskh Arabic\", serif",
+    "footer": "© ALK-🜂-2025 | مدرسة الوعي المتكامل\n\nresearch@alkarishy.school",
+    "h1": [
+      "المشاريع البحثية"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "ar",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1265,
+    "title": "المشاريع البحثية | ALK",
+    "visibleLanguages": [
+      "ar"
+    ],
+    "width": 1265
+  },
+  {
+    "route": "Quantum.html",
+    "requested": "ar",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "استكشاف بحثي للاستقرار وتطور الحالات في الأنظمة الكمومية المفتوحة.",
+    "dir": "rtl",
+    "font": "Amiri, \"Noto Naskh Arabic\", serif",
+    "footer": "© ALK-🜂-2025 | مدرسة الوعي المتكامل\n\nresearch@alkarishy.school",
+    "h1": [
+      "الأنظمة الكمومية والاستقرار"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "ar",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1265,
+    "title": "الأبحاث الكمومية | ALK",
+    "visibleLanguages": [
+      "ar"
+    ],
+    "width": 1265
+  },
+  {
+    "route": "about.html",
+    "requested": "ar",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "الرؤية التأسيسية والمهمة والأفكار التي توجه مدرسة الوعي المتكامل.",
+    "dir": "rtl",
+    "font": "Amiri, \"Noto Naskh Arabic\", serif",
+    "footer": "© 2025 ALKARISHY – مدرسة الوعي المتكامل 🜂",
+    "h1": [
+      "عن مدرسة الوعي المتكامل"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "ar",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1265,
+    "title": "عن مدرسة الوعي المتكامل | ALK",
+    "visibleLanguages": [
+      "ar"
+    ],
+    "width": 1265
+  },
+  {
+    "route": "ai.html",
+    "requested": "ar",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "أبحاث في الذكاء الاصطناعي المعتمد على الذاكرة ومعمارية القرار والأنظمة التكيفية.",
+    "dir": "rtl",
+    "font": "Amiri, \"Noto Naskh Arabic\", serif",
+    "footer": "© ALK-🜂-2025 | مدرسة الوعي المتكامل\n\nresearch@alkarishy.school",
+    "h1": [
+      "النماذج الإدراكية والذكاء الاصطناعي"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "ar",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1265,
+    "title": "الذكاء الاصطناعي والأنظمة التكيفية | ALK",
+    "visibleLanguages": [
+      "ar"
+    ],
+    "width": 1265
+  },
+  {
+    "route": "analysis.html",
+    "requested": "ar",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "دراسة بنية الأنظمة المعقدة واستقرارها وانحرافها وتفاعلها عبر الزمن.",
+    "dir": "rtl",
+    "font": "Amiri, \"Noto Naskh Arabic\", serif",
+    "footer": "© ALK-🜂-2025 | مدرسة الوعي المتكامل\n\nresearch@alkarishy.school",
+    "h1": [
+      "تحليل الأنظمة المعقدة"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "ar",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1265,
+    "title": "تحليل الأنظمة المعقدة | ALK",
+    "visibleLanguages": [
+      "ar"
+    ],
+    "width": 1265
+  },
+  {
+    "route": "bashan.html",
+    "requested": "ar",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "مشروع توثيقي لتثبيت لحظة وجود المعلومة أو الحدث الرقمي ضمن إطار مدرسة الوعي المتكامل.",
+    "dir": "rtl",
+    "font": "Amiri, \"Noto Naskh Arabic\", serif",
+    "footer": "© مدرسة الوعي المتكامل – ALK-🜂-2025\n\n“حين تُثبَّت الحقيقة في زمنها، لا تعود قابلة للإنكار.”",
+    "h1": [
+      "باشان"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "ar",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "ogDescription": "مشروع توثيقي لتثبيت لحظة وجود المعلومة أو الحدث الرقمي ضمن إطار مدرسة الوعي المتكامل.",
+    "ogTitle": "باشان: البصمة الزمنية للحقيقة الرقمية | ALK",
+    "scrollWidth": 1265,
+    "title": "باشان: البصمة الزمنية للحقيقة الرقمية | ALK",
+    "visibleLanguages": [
+      "ar",
+      "ar",
+      "ar"
+    ],
+    "width": 1265
+  },
+  {
+    "route": "books.html",
+    "requested": "ar",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "مكتبة كتب ومخطوطات مدرسة الوعي المتكامل ومشاريعها الفلسفية والعلمية.",
+    "dir": "rtl",
+    "font": "Amiri, \"Noto Naskh Arabic\", serif",
+    "footer": "© 2025 ALKARISHY – مدرسة الوعي المتكامل 🜂",
+    "h1": [
+      "كتب مدرسة الوعي المتكامل"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "ar",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1265,
+    "title": "كتب مدرسة الوعي المتكامل | ALK",
+    "visibleLanguages": [
+      "ar",
+      "ar"
+    ],
+    "width": 1265
+  },
+  {
+    "route": "contact.html",
+    "requested": "ar",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "معلومات التواصل والاستفسارات المتعلقة بالأبحاث والتعاون مع مدرسة الوعي المتكامل.",
+    "dir": "rtl",
+    "font": "Amiri, \"Noto Naskh Arabic\", serif",
+    "footer": "© ALK-🜂-2025 | مدرسة الوعي المتكامل\n\nresearch@alkarishy.school",
+    "h1": [
+      "التواصل"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "ar",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1265,
+    "title": "التواصل مع مدرسة الوعي المتكامل | ALK",
+    "visibleLanguages": [
+      "ar"
+    ],
+    "width": 1265
+  },
+  {
+    "route": "framework.html",
+    "requested": "ar",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "عرض الإطار المفاهيمي لمعمارية التحكم الموحدة وتطبيقاتها البحثية.",
+    "dir": "rtl",
+    "font": "Amiri, \"Noto Naskh Arabic\", serif",
+    "footer": "© ALK-🜂-2025",
+    "h1": [
+      "Unified Control Architecture"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "ar",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1265,
+    "title": "معمارية التحكم الموحدة | ALK",
+    "visibleLanguages": [
+      "ar"
+    ],
+    "width": 1265
+  },
+  {
+    "route": "gase.html",
+    "requested": "ar",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "نموذج أولي لتنظيم تنفيذ الوكلاء البرمجيين ضمن حدود تشغيلية وسجلات تدقيق.",
+    "dir": "rtl",
+    "font": "Amiri, \"Noto Naskh Arabic\", serif",
+    "footer": "© ALK · Bassam Alkarishy",
+    "h1": [
+      "بوابة GASE"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "ar",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1280,
+    "title": "بوابة GASE | ALK",
+    "visibleLanguages": [
+      "ar"
+    ],
+    "width": 1280
+  },
+  {
+    "route": "index.html",
+    "requested": "ar",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "إطار بحثي مستقل يستكشف الذكاء الاصطناعي والأنظمة المعقدة والذاكرة والوعي والزمن.",
+    "dir": "rtl",
+    "font": "Amiri, \"Noto Naskh Arabic\", serif",
+    "footer": "© ALK-🜂-2025 | مدرسة الوعي المتكامل\n\nالمؤسس: بسام القريشي\n\nresearch@alkarishy.school",
+    "h1": [
+      "مدرسة الوعي المتكامل"
+    ],
+    "headerOverlap": false,
+    "images": [
+      {
+        "src": "./img/bassam-founder.jpg",
+        "width": 761
+      }
+    ],
+    "lang": "ar",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "ogDescription": "إطار بحثي مستقل يستكشف الذكاء الاصطناعي والأنظمة المعقدة والذاكرة والوعي والزمن.",
+    "ogTitle": "مدرسة الوعي المتكامل | بسام القريشي",
+    "scrollWidth": 1265,
+    "title": "مدرسة الوعي المتكامل | بسام القريشي",
+    "visibleLanguages": [
+      "ar"
+    ],
+    "width": 1265
+  },
+  {
+    "route": "license.html",
+    "requested": "ar",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "معلومات التراخيص وشروط استخدام مواد مدرسة الوعي المتكامل.",
+    "dir": "rtl",
+    "font": "Amiri, \"Noto Naskh Arabic\", serif",
+    "h1": [
+      "صفحة التراخيص — ALK 🜂"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "ar",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1265,
+    "title": "التراخيص | ALK",
+    "visibleLanguages": [
+      "ar"
+    ],
+    "width": 1265
+  },
+  {
+    "route": "papers.html",
+    "requested": "ar",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "سجلات الأبحاث والمنشورات العلمية ومعرّفاتها الرقمية وروابط Zenodo.",
+    "dir": "rtl",
+    "font": "Amiri, \"Noto Naskh Arabic\", serif",
+    "footer": "© ALK-🜂-2025 | مدرسة الوعي المتكامل\n\nresearch@alkarishy.school",
+    "h1": [
+      "الأوراق البحثية"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "ar",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1265,
+    "title": "الأوراق البحثية والمنشورات العلمية | ALK",
+    "visibleLanguages": [
+      "ar",
+      "ar"
+    ],
+    "width": 1265
+  },
+  {
+    "route": "research.html",
+    "requested": "ar",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "عرض الاتجاهات البحثية في مدرسة الوعي المتكامل والنصوص التاريخية المرتبطة بها.",
+    "dir": "rtl",
+    "font": "Amiri, \"Noto Naskh Arabic\", serif",
+    "footer": "© 2025 ALK — Bassam Alkarishy",
+    "h1": [
+      "الاتجاهات البحثية"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "ar",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1265,
+    "title": "الاتجاهات البحثية | ALK",
+    "visibleLanguages": [
+      "ar"
+    ],
+    "width": 1265
+  },
+  {
+    "route": "school.html",
+    "requested": "ar",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "تعرف إلى المدرسة ومجالاتها البحثية ورؤيتها للأنظمة المعقدة والذكاء الاصطناعي والكم.",
+    "dir": "rtl",
+    "font": "Amiri, \"Noto Naskh Arabic\", serif",
+    "footer": "© ALK-🜂-2025 | مدرسة الوعي المتكامل\n\nresearch@alkarishy.school",
+    "h1": [
+      "حول مدرسة الوعي المتكامل"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "ar",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1265,
+    "title": "مدرسة الوعي المتكامل | ALK",
+    "visibleLanguages": [
+      "ar"
+    ],
+    "width": 1265
+  },
+  {
+    "route": "scrolls.html",
+    "requested": "ar",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "نصوص وأسفار فلسفية وروحية ضمن مشروع مدرسة الوعي المتكامل.",
+    "dir": "rtl",
+    "font": "Amiri, \"Noto Naskh Arabic\", serif",
+    "footer": "© 2025 ALKARISHY – مدرسة الوعي المتكامل 🜂",
+    "h1": [
+      "أسفار مدرسة الوعي المتكامل"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "ar",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1265,
+    "title": "أسفار مدرسة الوعي المتكامل | ALK",
+    "visibleLanguages": [
+      "ar"
+    ],
+    "width": 1265
+  },
+  {
+    "route": "stateguard.html",
+    "requested": "ar",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "نموذج برمجي أولي لسلامة المعاملات والتفويض والتعامل مع إلغاء الصلاحيات.",
+    "dir": "rtl",
+    "font": "Amiri, \"Noto Naskh Arabic\", serif",
+    "footer": "© ALK · Bassam Alkarishy",
+    "h1": [
+      "StateGuard"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "ar",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1280,
+    "title": "StateGuard | ALK",
+    "visibleLanguages": [
+      "ar"
+    ],
+    "width": 1280
+  },
+  {
+    "route": "technologies.html",
+    "requested": "ar",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "ابتكارات برمجية مستقلة للتقييم والاستفسار عن الترخيص، دون ادعاء اعتماد للإنتاج.",
+    "dir": "rtl",
+    "font": "Amiri, \"Noto Naskh Arabic\", serif",
+    "footer": "© ALK · Bassam Alkarishy",
+    "h1": [
+      "تقنيات ALK"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "ar",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1280,
+    "title": "تقنيات ALK | ALK",
+    "visibleLanguages": [
+      "ar"
+    ],
+    "width": 1280
+  },
+  {
+    "route": "Podcast.html",
+    "requested": "en",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "Audio recordings explain research ideas in complex systems, artificial intelligence and quantum systems.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK-🜂-2025 | School of Integrated Consciousness\n\nresearch@alkarishy.school",
+    "h1": [
+      "Analytical audio series"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "en",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1280,
+    "title": "Analytical audio series | ALK",
+    "visibleLanguages": [
+      "en"
+    ],
+    "width": 1280
+  },
+  {
+    "route": "Projects.html",
+    "requested": "en",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "An overview of research projects and workstreams at the School of Integrated Consciousness.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK-🜂-2025 | School of Integrated Consciousness\n\nresearch@alkarishy.school",
+    "h1": [
+      "Research projects"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "en",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1280,
+    "title": "Research projects | ALK",
+    "visibleLanguages": [
+      "en"
+    ],
+    "width": 1280
+  },
+  {
+    "route": "Quantum.html",
+    "requested": "en",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "Exploratory research into stability and state evolution in open quantum systems.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK-🜂-2025 | School of Integrated Consciousness\n\nresearch@alkarishy.school",
+    "h1": [
+      "Quantum systems and stability"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "en",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1265,
+    "title": "Quantum research | ALK",
+    "visibleLanguages": [
+      "en"
+    ],
+    "width": 1265
+  },
+  {
+    "route": "about.html",
+    "requested": "en",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "The founding vision, mission and ideas guiding the School of Integrated Consciousness.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© 2025 ALKARISHY – School of Integrated Consciousness 🜂",
+    "h1": [
+      "About the School of Integrated Consciousness"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "en",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1265,
+    "title": "About the School of Integrated Consciousness | ALK",
+    "visibleLanguages": [
+      "en"
+    ],
+    "width": 1265
+  },
+  {
+    "route": "ai.html",
+    "requested": "en",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "Research on memory-driven AI, decision architecture and adaptive systems.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK-🜂-2025 | School of Integrated Consciousness\n\nresearch@alkarishy.school",
+    "h1": [
+      "Cognitive models and artificial intelligence"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "en",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1280,
+    "title": "Artificial intelligence and adaptive systems | ALK",
+    "visibleLanguages": [
+      "en"
+    ],
+    "width": 1280
+  },
+  {
+    "route": "analysis.html",
+    "requested": "en",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "Study of structure, stability, drift and interaction in complex systems over time.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK-🜂-2025 | School of Integrated Consciousness\n\nresearch@alkarishy.school",
+    "h1": [
+      "Complex systems analysis"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "en",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1280,
+    "title": "Complex systems analysis | ALK",
+    "visibleLanguages": [
+      "en"
+    ],
+    "width": 1280
+  },
+  {
+    "route": "bashan.html",
+    "requested": "en",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "A documentation project for establishing when digital information or an event first existed.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© School of Integrated Consciousness – ALK-🜂-2025\n\n“When truth is anchored in its time, it can no longer be denied.”",
+    "h1": [
+      "Bashan — The temporal imprint of digital truth"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "en",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "ogDescription": "A documentation project for establishing when digital information or an event first existed.",
+    "ogTitle": "Bashan: timestamping digital evidence | ALK",
+    "scrollWidth": 1265,
+    "title": "Bashan: timestamping digital evidence | ALK",
+    "visibleLanguages": [
+      "en"
+    ],
+    "width": 1265
+  },
+  {
+    "route": "books.html",
+    "requested": "en",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "Books and manuscripts from the philosophical and scientific projects of the School of Integrated Consciousness.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© 2025 ALKARISHY – School of Integrated Consciousness 🜂",
+    "h1": [
+      "Books of the School of Integrated Consciousness"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "en",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1265,
+    "title": "Books of the School of Integrated Consciousness | ALK",
+    "visibleLanguages": [
+      "en",
+      "en"
+    ],
+    "width": 1265
+  },
+  {
+    "route": "contact.html",
+    "requested": "en",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "Contact information and inquiries about research and collaboration with the School of Integrated Consciousness.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK-🜂-2025 | School of Integrated Consciousness\n\nresearch@alkarishy.school",
+    "h1": [
+      "Contact"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "en",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1280,
+    "title": "Contact the School of Integrated Consciousness | ALK",
+    "visibleLanguages": [
+      "en"
+    ],
+    "width": 1280
+  },
+  {
+    "route": "framework.html",
+    "requested": "en",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "An overview of the unified control architecture and its research applications.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK-🜂-2025",
+    "h1": [
+      "Unified Control Architecture"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "en",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1265,
+    "title": "Unified control architecture | ALK",
+    "visibleLanguages": [
+      "en"
+    ],
+    "width": 1265
+  },
+  {
+    "route": "gase.html",
+    "requested": "en",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "A prototype for governed software-agent execution with operational limits and audit records.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK · Bassam Alkarishy",
+    "h1": [
+      "GASE Gateway"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "en",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1280,
+    "title": "GASE Gateway | ALK",
+    "visibleLanguages": [
+      "en"
+    ],
+    "width": 1280
+  },
+  {
+    "route": "index.html",
+    "requested": "en",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "An independent research framework exploring artificial intelligence, complex systems, memory, consciousness and time.",
+    "dir": "ltr",
+    "font": "Georgia, serif",
+    "footer": "© ALK-🜂-2025 | School of Integrated Consciousness\n\nFounder: Bassam Alkarishy\n\nresearch@alkarishy.school",
+    "h1": [
+      "School of Integrated Consciousness"
+    ],
+    "headerOverlap": false,
+    "images": [
+      {
+        "src": "./img/bassam-founder.jpg",
+        "width": 761
+      }
+    ],
+    "lang": "en",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "ogDescription": "An independent research framework exploring artificial intelligence, complex systems, memory, consciousness and time.",
+    "ogTitle": "School of Integrated Consciousness | Bassam Alkarishy",
+    "scrollWidth": 1265,
+    "title": "School of Integrated Consciousness | Bassam Alkarishy",
+    "visibleLanguages": [
+      "en"
+    ],
+    "width": 1265
+  },
+  {
+    "route": "license.html",
+    "requested": "en",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "Licensing information and terms for materials from the School of Integrated Consciousness.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "h1": [
+      "Licensing — ALK 🜂"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "en",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1265,
+    "title": "Licensing | ALK",
+    "visibleLanguages": [
+      "en"
+    ],
+    "width": 1265
+  },
+  {
+    "route": "papers.html",
+    "requested": "en",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "Research records, scientific publications, persistent identifiers and Zenodo links.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK-🜂-2025 | School of Integrated Consciousness\n\nresearch@alkarishy.school",
+    "h1": [
+      "Research papers"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "en",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1265,
+    "title": "Research papers and scientific publications | ALK",
+    "visibleLanguages": [
+      "en",
+      "en"
+    ],
+    "width": 1265
+  },
+  {
+    "route": "research.html",
+    "requested": "en",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "An overview of research directions at the School of Integrated Consciousness and related historical texts.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© 2025 ALK — Bassam Alkarishy",
+    "h1": [
+      "Research directions"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "en",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1265,
+    "title": "Research directions | ALK",
+    "visibleLanguages": [
+      "en"
+    ],
+    "width": 1265
+  },
+  {
+    "route": "school.html",
+    "requested": "en",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "Explore the school and its research in complex systems, artificial intelligence and quantum systems.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK-🜂-2025 | School of Integrated Consciousness\n\nresearch@alkarishy.school",
+    "h1": [
+      "About the School of Integrated Consciousness"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "en",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1280,
+    "title": "School of Integrated Consciousness | ALK",
+    "visibleLanguages": [
+      "en"
+    ],
+    "width": 1280
+  },
+  {
+    "route": "scrolls.html",
+    "requested": "en",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "Philosophical and spiritual texts from the School of Integrated Consciousness project.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© 2025 ALKARISHY – School of Integrated Consciousness 🜂",
+    "h1": [
+      "Scrolls of the School of Integrated Consciousness"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "en",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1265,
+    "title": "Scrolls of the School of Integrated Consciousness | ALK",
+    "visibleLanguages": [
+      "en"
+    ],
+    "width": 1265
+  },
+  {
+    "route": "stateguard.html",
+    "requested": "en",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "A software prototype for transaction and authorization integrity, including revocation handling.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK · Bassam Alkarishy",
+    "h1": [
+      "StateGuard"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "en",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1280,
+    "title": "StateGuard | ALK",
+    "visibleLanguages": [
+      "en"
+    ],
+    "width": 1280
+  },
+  {
+    "route": "technologies.html",
+    "requested": "en",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "Independent software innovations for evaluation and licensing inquiries, without production-certification claims.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK · Bassam Alkarishy",
+    "h1": [
+      "ALK Technologies"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "en",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1280,
+    "title": "ALK Technologies | ALK",
+    "visibleLanguages": [
+      "en"
+    ],
+    "width": 1280
+  },
+  {
+    "route": "Podcast.html",
+    "requested": "de",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "Audioaufnahmen erläutern Forschungsideen zu komplexen Systemen, künstlicher Intelligenz und Quantensystemen.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK-🜂-2025 | Schule des integrierten Bewusstseins\n\nresearch@alkarishy.school",
+    "h1": [
+      "Analytische Audioreihe"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "de",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1280,
+    "title": "Analytische Audioreihe | ALK",
+    "visibleLanguages": [
+      "de"
+    ],
+    "width": 1280
+  },
+  {
+    "route": "Projects.html",
+    "requested": "de",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "Ein Überblick über Forschungsprojekte und Arbeitsbereiche der Schule des integrierten Bewusstseins.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK-🜂-2025 | Schule des integrierten Bewusstseins\n\nresearch@alkarishy.school",
+    "h1": [
+      "Forschungsprojekte"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "de",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1280,
+    "title": "Forschungsprojekte | ALK",
+    "visibleLanguages": [
+      "de"
+    ],
+    "width": 1280
+  },
+  {
+    "route": "Quantum.html",
+    "requested": "de",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "Explorative Forschung zu Stabilität und Zustandsentwicklung in offenen Quantensystemen.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK-🜂-2025 | Schule des integrierten Bewusstseins\n\nresearch@alkarishy.school",
+    "h1": [
+      "Quantensysteme und Stabilität"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "de",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1265,
+    "title": "Quantenforschung | ALK",
+    "visibleLanguages": [
+      "de"
+    ],
+    "width": 1265
+  },
+  {
+    "route": "about.html",
+    "requested": "de",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "Gründungsvision, Auftrag und Leitgedanken der Schule des integrierten Bewusstseins.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© 2025 ALKARISHY – Schule des integrierten Bewusstseins 🜂",
+    "h1": [
+      "Über die Schule des integrierten Bewusstseins"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "de",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1265,
+    "title": "Über die Schule des integrierten Bewusstseins | ALK",
+    "visibleLanguages": [
+      "de"
+    ],
+    "width": 1265
+  },
+  {
+    "route": "ai.html",
+    "requested": "de",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "Forschung zu gedächtnisbasierter KI, Entscheidungsarchitektur und adaptiven Systemen.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK-🜂-2025 | Schule des integrierten Bewusstseins\n\nresearch@alkarishy.school",
+    "h1": [
+      "Kognitive Modelle und künstliche Intelligenz"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "de",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1280,
+    "title": "Künstliche Intelligenz und adaptive Systeme | ALK",
+    "visibleLanguages": [
+      "de"
+    ],
+    "width": 1280
+  },
+  {
+    "route": "analysis.html",
+    "requested": "de",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "Untersuchung von Struktur, Stabilität, Drift und Wechselwirkungen komplexer Systeme im Zeitverlauf.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK-🜂-2025 | Schule des integrierten Bewusstseins\n\nresearch@alkarishy.school",
+    "h1": [
+      "Analyse komplexer Systeme"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "de",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1280,
+    "title": "Analyse komplexer Systeme | ALK",
+    "visibleLanguages": [
+      "de"
+    ],
+    "width": 1280
+  },
+  {
+    "route": "bashan.html",
+    "requested": "de",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "Ein Dokumentationsprojekt zur Feststellung, wann digitale Informationen oder Ereignisse erstmals vorlagen.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© Schule des integrierten Bewusstseins – ALK-🜂-2025\n\n„Wenn Wahrheit in ihrer Zeit verankert ist, kann sie nicht mehr geleugnet werden.“",
+    "h1": [
+      "Bashan — Der zeitliche Fingerabdruck digitaler Wahrheit"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "de",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "ogDescription": "Ein Dokumentationsprojekt zur Feststellung, wann digitale Informationen oder Ereignisse erstmals vorlagen.",
+    "ogTitle": "Bashan: Zeitnachweis digitaler Informationen | ALK",
+    "scrollWidth": 1265,
+    "title": "Bashan: Zeitnachweis digitaler Informationen | ALK",
+    "visibleLanguages": [
+      "de"
+    ],
+    "width": 1265
+  },
+  {
+    "route": "books.html",
+    "requested": "de",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "Bücher und Manuskripte aus den philosophischen und wissenschaftlichen Projekten der Schule.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© 2025 ALKARISHY – Schule des integrierten Bewusstseins 🜂",
+    "h1": [
+      "Bücher der Schule des integrierten Bewusstseins"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "de",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1265,
+    "title": "Bücher der Schule des integrierten Bewusstseins | ALK",
+    "visibleLanguages": [
+      "de",
+      "de"
+    ],
+    "width": 1265
+  },
+  {
+    "route": "contact.html",
+    "requested": "de",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "Kontaktinformationen und Anfragen zu Forschung und Zusammenarbeit mit der Schule des integrierten Bewusstseins.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK-🜂-2025 | Schule des integrierten Bewusstseins\n\nresearch@alkarishy.school",
+    "h1": [
+      "Kontakt"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "de",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1280,
+    "title": "Kontakt zur Schule des integrierten Bewusstseins | ALK",
+    "visibleLanguages": [
+      "de"
+    ],
+    "width": 1280
+  },
+  {
+    "route": "framework.html",
+    "requested": "de",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "Ein Überblick über die einheitliche Kontrollarchitektur und ihre Forschungsanwendungen.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK-🜂-2025",
+    "h1": [
+      "Unified Control Architecture"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "de",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1265,
+    "title": "Einheitliche Kontrollarchitektur | ALK",
+    "visibleLanguages": [
+      "de"
+    ],
+    "width": 1265
+  },
+  {
+    "route": "gase.html",
+    "requested": "de",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "Ein Prototyp zur kontrollierten Ausführung von Softwareagenten mit Betriebsgrenzen und Auditprotokollen.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK · Bassam Alkarishy",
+    "h1": [
+      "GASE Gateway"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "de",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1280,
+    "title": "GASE Gateway | ALK",
+    "visibleLanguages": [
+      "de"
+    ],
+    "width": 1280
+  },
+  {
+    "route": "index.html",
+    "requested": "de",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "Ein unabhängiger Forschungsrahmen zu künstlicher Intelligenz, komplexen Systemen, Gedächtnis, Bewusstsein und Zeit.",
+    "dir": "ltr",
+    "font": "Georgia, serif",
+    "footer": "© ALK-🜂-2025 | Schule des integrierten Bewusstseins\n\nGründer: Bassam Alkarishy\n\nresearch@alkarishy.school",
+    "h1": [
+      "Schule des integrierten Bewusstseins"
+    ],
+    "headerOverlap": false,
+    "images": [
+      {
+        "src": "./img/bassam-founder.jpg",
+        "width": 761
+      }
+    ],
+    "lang": "de",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "ogDescription": "Ein unabhängiger Forschungsrahmen zu künstlicher Intelligenz, komplexen Systemen, Gedächtnis, Bewusstsein und Zeit.",
+    "ogTitle": "Schule des integrierten Bewusstseins | Bassam Alkarishy",
+    "scrollWidth": 1265,
+    "title": "Schule des integrierten Bewusstseins | Bassam Alkarishy",
+    "visibleLanguages": [
+      "de"
+    ],
+    "width": 1265
+  },
+  {
+    "route": "license.html",
+    "requested": "de",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "Lizenzinformationen und Nutzungsbedingungen für Materialien der Schule des integrierten Bewusstseins.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "h1": [
+      "Lizenzierung — ALK 🜂"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "de",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1265,
+    "title": "Lizenzen | ALK",
+    "visibleLanguages": [
+      "de"
+    ],
+    "width": 1265
+  },
+  {
+    "route": "papers.html",
+    "requested": "de",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "Forschungsnachweise, wissenschaftliche Publikationen, persistente Kennungen und Zenodo-Links.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK-🜂-2025 | Schule des integrierten Bewusstseins\n\nresearch@alkarishy.school",
+    "h1": [
+      "Forschungsarbeiten"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "de",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1265,
+    "title": "Forschungsarbeiten und wissenschaftliche Publikationen | ALK",
+    "visibleLanguages": [
+      "de",
+      "de"
+    ],
+    "width": 1265
+  },
+  {
+    "route": "research.html",
+    "requested": "de",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "Ein Überblick über die Forschungsrichtungen der Schule des integrierten Bewusstseins und zugehörige historische Texte.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© 2025 ALK — Bassam Alkarishy",
+    "h1": [
+      "Forschungsrichtungen"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "de",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1265,
+    "title": "Forschungsrichtungen | ALK",
+    "visibleLanguages": [
+      "de"
+    ],
+    "width": 1265
+  },
+  {
+    "route": "school.html",
+    "requested": "de",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "Die Schule und ihre Forschung zu komplexen Systemen, künstlicher Intelligenz und Quantensystemen.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK-🜂-2025 | Schule des integrierten Bewusstseins\n\nresearch@alkarishy.school",
+    "h1": [
+      "Über die Schule des integrierten Bewusstseins"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "de",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1280,
+    "title": "Schule des integrierten Bewusstseins | ALK",
+    "visibleLanguages": [
+      "de"
+    ],
+    "width": 1280
+  },
+  {
+    "route": "scrolls.html",
+    "requested": "de",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "Philosophische und spirituelle Texte aus dem Projekt der Schule des integrierten Bewusstseins.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© 2025 ALKARISHY – Schule des integrierten Bewusstseins 🜂",
+    "h1": [
+      "Schriften der Schule des integrierten Bewusstseins"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "de",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1265,
+    "title": "Schriften der Schule des integrierten Bewusstseins | ALK",
+    "visibleLanguages": [
+      "de"
+    ],
+    "width": 1265
+  },
+  {
+    "route": "stateguard.html",
+    "requested": "de",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "Ein Softwareprototyp zur Integrität von Transaktionen und Autorisierung, einschließlich Widerruf.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK · Bassam Alkarishy",
+    "h1": [
+      "StateGuard"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "de",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1280,
+    "title": "StateGuard | ALK",
+    "visibleLanguages": [
+      "de"
+    ],
+    "width": 1280
+  },
+  {
+    "route": "technologies.html",
+    "requested": "de",
+    "viewport": 1280,
+    "clippedText": [],
+    "description": "Unabhängige Softwareinnovationen zur Evaluierung und Lizenzanfrage, ohne Anspruch auf Produktionszertifizierung.",
+    "dir": "ltr",
+    "font": "system-ui, sans-serif",
+    "footer": "© ALK · Bassam Alkarishy",
+    "h1": [
+      "ALK Technologies"
+    ],
+    "headerOverlap": false,
+    "images": [],
+    "lang": "de",
+    "languageLinks": [
+      {
+        "href": "?lang=ar",
+        "lang": "ar"
+      },
+      {
+        "href": "?lang=en",
+        "lang": "en"
+      },
+      {
+        "href": "?lang=de",
+        "lang": "de"
+      }
+    ],
+    "scrollWidth": 1280,
+    "title": "ALK Technologies | ALK",
+    "visibleLanguages": [
+      "de"
+    ],
+    "width": 1280
+  }
+]
