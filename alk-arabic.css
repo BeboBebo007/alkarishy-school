@@ -1,0 +1,8 @@
+@font-face{font-family:Amiri;src:url("fonts/Amiri-Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+:lang(ar):not(svg):not(path):not(i){font-family:Amiri,"Noto Naskh Arabic",serif!important}
+
+/* Shared return navigation */
+.alk-return-bar{display:flex;justify-content:flex-start;max-width:1180px;margin:12px auto;padding:0 16px;box-sizing:border-box}
+.alk-return-bar .alk-return-link{display:none;align-items:center;gap:.45em;padding:8px 18px;border:1px solid #d4af37;border-radius:8px;background:#151515;color:#e5c76d;text-decoration:none;font-size:1rem;line-height:1.5;min-height:44px;box-sizing:border-box}
+html[lang="ar"] .alk-return-bar [data-return-lang="ar"],html[lang="de"] .alk-return-bar [data-return-lang="de"],html:not([lang="ar"]):not([lang="de"]) .alk-return-bar [data-return-lang="en"]{display:inline-flex}
+.alk-return-bar .alk-return-link:hover,.alk-return-bar .alk-return-link:focus-visible{background:#e5c76d;color:#111;outline:2px solid #e5c76d;outline-offset:3px}

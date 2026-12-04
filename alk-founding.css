@@ -1,0 +1,10 @@
+/* Local founding statement; scoped to school.html. */
+.alk-founding{scroll-margin-top:110px;line-height:1.85;overflow-wrap:break-word}
+.alk-founding h2{text-align:center;font-size:clamp(1.7rem,4vw,2.6rem)}
+.alk-founding h3{color:#e5c76d;margin:1.8rem 0 .7rem;font-size:1.35rem}
+.alk-founding p{margin:.8rem 0}.alk-founding ul{padding-inline-start:1.5rem}.alk-founding li{margin:.6rem 0}.alk-founding strong{color:#e5c76d}
+.alk-five{width:100%;max-width:440px;margin:2rem auto;text-align:center;background:#090b10;border:1px solid #665528;border-radius:18px;padding:8px;box-sizing:border-box}
+.alk-five svg{display:block;width:100%;height:auto;overflow:visible}.alk-five figcaption{color:#e5c76d;font-size:1.15rem;padding:0 8px 12px}.alk-five-halo{opacity:.04;animation:alk-five-glow 10s infinite;animation-delay:var(--delay)}
+@keyframes alk-five-glow{0%,20%,100%{opacity:.04}8%{opacity:.65}14%{opacity:.32}}
+@media(prefers-reduced-motion:reduce){.alk-five-halo{animation:none;opacity:.12}}
+.alk-founding-motto{text-align:center;color:#e5c76d;border-block:1px solid #665528;padding:1rem;font-weight:bold}.alk-founding footer{text-align:center;color:#c8b991;margin-top:1.5rem}
