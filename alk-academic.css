@@ -27,3 +27,14 @@
 @keyframes academicHalo{0%,100%{opacity:0;transform:scale(.6)}40%{opacity:.7}85%{opacity:0;transform:scale(2.2)}}
 @keyframes academicWave{0%{transform:translate(-50%,-50%) scale(1);opacity:.55}100%{transform:translate(-50%,-50%) scale(5.5);opacity:0}}
 @media(prefers-reduced-motion:reduce){.radar-layout .radar-dot,.radar-layout .radar-dot::after,.radar-layout .radar-sweep,.academic-wave{animation:none!important}.academic-wave,.radar-layout .radar-dot::after{display:none}.radar-layout .radar-dot{opacity:1}}
+
+/* Published theories: primary navigation, not a feature card. */
+.alk-nav:has(> .alk-theories[open]){z-index:1010}
+.alk-nav .alk-theories{position:relative;color:#e5c76d}
+.alk-nav .alk-theories summary{cursor:pointer;padding:6px;min-height:44px;line-height:32px}
+.alk-nav .alk-theories summary:focus-visible{outline:2px solid #e5c76d;outline-offset:2px}
+.alk-nav .alk-theories-links{display:grid;min-width:16rem;max-width:min(23rem,85vw);position:absolute;inset-block-start:100%;inset-inline-start:0;background:#101010;border:1px solid #806b30;border-radius:8px;z-index:1100;padding:4px}
+.alk-nav .alk-theories-links a{min-height:44px;line-height:1.55;padding:9px 12px;overflow-wrap:anywhere}
+.alk-nav .alk-theories-links a:hover,.alk-nav .alk-theories-links a:focus-visible{background:#242017}
+.alk-nav .alk-theories:not([open]) .alk-theories-links{display:none}
+@media(max-width:850px){.alk-nav .alk-theories[open]{flex-basis:100%}.alk-nav .alk-theories-links{position:static;min-width:0;max-width:none}}
